@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T01:13:29.243Z",
-  "count": 41,
+  "updated": "2026-12-09T12:42:33.720Z",
+  "count": 31,
   "items": [
     {
       "title": "«Ингосстрах» завершил выплаты продавцам Ozon за поврежденные товары",
@@ -13,55 +13,43 @@
         "OZON",
         "汇率"
       ],
-      "titleZh": "“英戈斯塔赫”保险公司已向Ozon的卖家支付了受损商品的赔偿款。"
+      "titleZh": "Ingosstrakh 已完成向 Ozon 卖家支付损坏商品的款项"
     },
     {
-      "title": "«Эксмо» могло торговать ЛГБТ-книгами через Казахстан",
-      "link": "https://iz.ru/2215832/2026-12-09/eksmo-moglo-torgovat-lgbt-knigami-cherez-kazakhstan",
-      "source": "Izvestia",
-      "pubDate": "Wed, 09 Dec 2026 01:05:00 +0300",
-      "summary": "<p>Руководство издательского холдинга «Эксмо» после признания международного движения ЛГБТ экстремистским и запрета его деятельности в РФ продолжило поставки снятых с продажи книг в Казахстан, откуда они могли поступать ",
-      "tags": [
-        "需求↑",
-        "供给↓"
-      ],
-      "titleZh": "“艾克斯莫”出版社可能通过哈萨克斯坦销售LGBT书籍。"
-    },
-    {
-      "title": "Ученые предупредили о риске дефицита пива в 2027 году",
-      "link": "https://iz.ru/2215790/2026-12-09/uchenye-predupredili-o-riske-defitcita-piva-v-2027-godu",
-      "source": "Izvestia",
-      "pubDate": "Wed, 09 Dec 2026 00:14:26 +0300",
-      "summary": "<p>Засухи и наводнения, связанные с климатическим явлением Эль-Ниньо, могут привести к неурожаю сразу в нескольких странах и спровоцировать глобальный продовольственный кризис, в том числе подорожание пива. Об этом пишет",
-      "tags": [
-        "需求↑",
-        "价格"
-      ],
-      "titleZh": "科学家警告称，2027年可能出现啤酒短缺的风险"
-    },
-    {
-      "title": "США обвинили трех человек в поставках технологий Nvidia в Китай",
-      "link": "https://lenta.ru/news/2026/12/08/ssha-obvinili-treh-chelovek-v-postavkah-tehnologiy-nvidia-v-kitay/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 19:59:00 +0300",
+      "title": "Минфин разместил ОФЗ выпуска 29030 в объеме 500 млрд рублей",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/09/1419300-minfin-razmestil",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 14:50:16 +0300",
       "summary": "",
       "tags": [
         "供给↓",
-        "中俄贸易"
+        "汇率"
       ],
-      "titleZh": "美国指控三人向中国供应英伟达技术"
+      "titleZh": "财政部发行了29030号OFZ，金额为5000亿卢布"
     },
     {
-      "title": "Популярная российская певица пожаловалась на мужа из-за кольца за миллионы рублей",
-      "link": "https://lenta.ru/news/2026/12/08/populyarnaya-rossiyskaya-pevitsa-pozhalovalas-na-muzha-iz-za-koltsa-za-milliony-rubley/",
+      "title": "Валюта покупателя российского газа снова упала",
+      "link": "https://lenta.ru/news/2026/12/09/valyuta-pokupatelya-rossiyskogo-gaza-snova-upala/",
       "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 18:35:00 +0300",
+      "pubDate": "Wed, 09 Dec 2026 14:37:00 +0300",
       "summary": "",
       "tags": [
         "需求↑",
         "汇率"
       ],
-      "titleZh": "俄罗斯知名女歌手因价值数百万卢布的戒指而抱怨丈夫"
+      "titleZh": "俄罗斯天然气买家的货币再次下跌"
+    },
+    {
+      "title": "Глава Росприроднадзора обратилась к маркетплейсам из-за продажи редких животных",
+      "link": "https://www.vedomosti.ru/society/news/2026/12/09/1419156-glava-rosprirodnadzora-obratilas",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 06:57:06 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑",
+        "平台"
+      ],
+      "titleZh": "Rosprirodnadzor 的负责人转向市场出售稀有动物"
     },
     {
       "title": "В Иране объявили выходной для снижения потребления топлива",
@@ -73,84 +61,194 @@
         "需求↑",
         "供给↓"
       ],
-      "titleZh": "伊朗宣布放假以减少燃油消耗"
+      "titleZh": "伊朗宣布放假以减少燃料消耗"
     },
     {
-      "title": "Трамп не сможет сократить военный контингент в Европе ниже 76 тысяч человек",
-      "link": "https://ria.ru/20261209/tramp-2137115723.html",
+      "title": "Путин обсудил с Героем России Савинковым поставки БПЛА \"Лис\" в зону СВО",
+      "link": "https://ria.ru/20261209/putin-2137273808.html",
       "source": "RIA",
-      "pubDate": "Wed, 09 Dec 2026 04:08:05 +0300",
+      "pubDate": "Wed, 09 Dec 2026 15:40:07 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "特朗普无法将驻欧美军人数削减至7.6万人以下"
+      "titleZh": "普京与俄罗斯英雄萨文科夫讨论向北方军区供应Lis无人机事宜"
     },
     {
-      "title": "Rapporteur сообщило о планах ЕК прекратить производство меха в ЕС к 2033 году",
-      "link": "https://iz.ru/2215840/2026-12-09/rapporteur-soobshchilo-o-planakh-ek-prekratit-proizvodstvo-mekha-v-es-k-2033-godu",
-      "source": "Izvestia",
-      "pubDate": "Wed, 09 Dec 2026 02:53:59 +0300",
-      "summary": "<p>Европейская комиссия (ЕК) рассмотрит возможность полного отказа от производства меха на территории Евросоюза (ЕС) к концу 2033 года. Об этом 8 декабря сообщает издание <a href=\"https://www.rapporteur.com/news/exclusiv",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "Rapporteur报道称，欧盟委员会计划到2033年在欧盟境内停止毛皮生产。"
-    },
-    {
-      "title": "S7 назвала самые популярные направления в новогодние праздники",
-      "link": "https://ria.ru/20261209/s7-2137112116.html",
+      "title": "Вирусолог оценил вероятность распространения вируса Йезо в России",
+      "link": "https://ria.ru/20261209/virusolog-2137273075.html",
       "source": "RIA",
-      "pubDate": "Wed, 09 Dec 2026 02:43:06 +0300",
+      "pubDate": "Wed, 09 Dec 2026 15:39:30 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "S7航空公司公布了新年假期最热门的目的地"
+      "titleZh": "病毒学家评估了杰佐病毒在俄罗斯传播的可能性"
     },
     {
-      "title": "Музыкальный сервис Vevo прекратит работу в начале 2027 года",
-      "link": "https://iz.ru/2215833/muzykalnyi-servis-vevo-prekratit-rabotu-v-nachale-2027-goda-izic",
+      "title": "Россияне оценили тренд на ИИ-фотосессии для детей в детских садах",
+      "link": "https://iz.ru/2216161/rossiyane-ocenili-trend-na-II-fotosessii-dlya-detej-v-detskih-sadah",
       "source": "Izvestia",
-      "pubDate": "Wed, 09 Dec 2026 02:26:06 +0300",
-      "summary": "<p>Музыкальный видеосервис Vevo прекратит деятельность в первом квартале 2027 года. Его операции в сфере продаж рекламы и распространения видео поэтапно передадут компаниям Sony Music и Universal Music Group. Об этом 8 д",
+      "pubDate": "Wed, 09 Dec 2026 15:13:28 +0300",
+      "summary": "<p>В российских детских садах набирают популярность фотосессии с применением искусственного интеллекта (ИИ), но результаты таких съемок всё чаще вызывают неоднозначную реакцию у родителей. Жительница Тюмени Ирина Саннико",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "音乐服务平台 Vevo 将于 2027 年初停止运营"
+      "titleZh": "俄罗斯人欣赏幼儿园儿童人工智能拍照趋势"
     },
     {
-      "title": "Немецкая спецслужба подготовила новый удар по набирающей популярность АдГ",
-      "link": "https://lenta.ru/news/2026/12/09/nemetskaya-spetssluzhba-podgotovila-novyy-udar-po-nabirayuschey-populyarnost-adg/",
+      "title": "Дилеры спрогнозировали рекордные продажи машин в конце 2026 года",
+      "link": "https://lenta.ru/news/2026/12/09/dilery-sprognozirovali-rekordnye-prodazhi-mashin-v-kontse-2026-goda/",
       "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 01:33:00 +0300",
+      "pubDate": "Wed, 09 Dec 2026 14:58:11 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "德国情报部门对日益受欢迎的德国另类选择党（AfD）发起了新一轮打击。"
+      "titleZh": "经销商预测 2026 年底汽车销量将创历史新高"
     },
     {
-      "title": "В МИД РФ оценили вероятность возвращения ЮАР на площадку G20",
-      "link": "https://iz.ru/2215837/2026-12-09/v-mid-rf-otcenili-veroiatnost-vozvrashcheniia-iuar-na-ploshchadku-g20",
+      "title": "Поэта Василину Орлову заочно приговорили к 7,5 года колонии",
+      "link": "https://iz.ru/2216157/poeta-vasilinu-orlovu-zaochno-prigovorili-k-75-goda-kolonii-izi",
       "source": "Izvestia",
-      "pubDate": "Wed, 09 Dec 2026 01:20:00 +0300",
-      "summary": "<p>Южно-Африканская Республика скоро должна вернуться к участию в работе «Группы двадцати» (G20), а ее неприглашение воспринимается почти всеми членами форума как злоупотребление. Об этом «Известиям» заявил посол по особ",
+      "pubDate": "Wed, 09 Dec 2026 14:45:59 +0300",
+      "summary": "<p>Суд заочно вынес обвинительный приговор прозаику и поэту Василине Орловой (признана в РФ иноагентом, внесена в перечень экстремистов и террористов) по делу о распространении фейков о Вооруженных силах (ВС) России. Об ",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "俄罗斯外交部评估了南非重返G20的可能性"
+      "titleZh": "诗人瓦西里娜·奥尔洛娃被缺席判处 7.5 年监禁"
     },
     {
-      "title": "Китай стал вторым по популярности направлением для российских туристов",
-      "link": "https://iz.ru/2215810/2026-12-09/kitai-stal-vtorym-po-populiarnosti-napravleniem-dlia-rossiiskikh-turistov",
+      "title": "Ученые раскрыли связь сокращений сердца с его восстановлением",
+      "link": "https://iz.ru/2216145/uchenye-raskryli-sviaz-sokrashchenii-serdtca-s-ego-vosstanovleniem-izi",
       "source": "Izvestia",
-      "pubDate": "Wed, 09 Dec 2026 00:42:55 +0300",
-      "summary": "<p>Китай занял второе место после <a href=\"https://iz.ru/tag/turtciia\" target=\"_blank\">Турции</a> по популярности среди российских туристов благодаря введению безвизового режима. Об этом 8 декабря заявил спецпредставител",
+      "pubDate": "Wed, 09 Dec 2026 14:44:53 +0300",
+      "summary": "<p>Ученые австралийского медицинского исследовательского института QIMR Berghofer обнаружили, что временное ослабление сокращений сердечных клеток может вновь запустить их деление в лабораторных моделях. Результаты помог",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "科学家发现心脏收缩与其恢复之间的联系"
+    },
+    {
+      "title": "В Британии пожаловались на лучшее оснащение экспортных Typhoon",
+      "link": "https://lenta.ru/news/2026/12/09/v-britanii-pozhalovalis-na-luchshee-osnaschenie-eksportnyh-typhoon/",
+      "source": "Lenta",
+      "pubDate": "Wed, 09 Dec 2026 14:33:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "在英国，他们抱怨出口台风的更好装备"
+    },
+    {
+      "title": "Sony назвала крайний срок заказа дисков PlayStation",
+      "link": "https://lenta.ru/news/2026/12/09/ps-disc/",
+      "source": "Lenta",
+      "pubDate": "Wed, 09 Dec 2026 13:46:48 +0300",
+      "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "中国已成为俄罗斯游客的第二大热门目的地"
+      "titleZh": "索尼宣布 PlayStation 光盘订购截止日期"
+    },
+    {
+      "title": "Россиян предупредили об опасности популярного новогоднего украшения",
+      "link": "https://lenta.ru/news/2026/12/09/rossiyan-predupredili-ob-opasnosti-populyarnogo-novogodnego-ukrasheniya/",
+      "source": "Lenta",
+      "pubDate": "Wed, 09 Dec 2026 13:42:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯人警告流行新年装饰的危险"
+    },
+    {
+      "title": "Железнодорожные поставки ключевой российской агрокультуры резко выросли",
+      "link": "https://lenta.ru/news/2026/12/09/zheleznodorozhnye-postavki-klyuchevoy-rossiyskoy-agrokultury-rezko-vyrosli/",
+      "source": "Lenta",
+      "pubDate": "Wed, 09 Dec 2026 13:41:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯主要农作物的铁路运输量大幅增加"
+    },
+    {
+      "title": "«Фосагро» начало размещение допвыпуска замещающих облигаций серии ЗО28-Д",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/09/1419249-razmeschenie-dopvipuska",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 12:35:18 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "Phosagro 已开始增发 ZO28-D 系列替代债券"
+    },
+    {
+      "title": "СМИ узнали о планах властей расширить мощности для импорта топлива",
+      "link": "https://lenta.ru/news/2026/12/09/smi-uznali-o-planah-vlastey-rasshirit-moschnosti-dlya-importa-topliva/",
+      "source": "Lenta",
+      "pubDate": "Wed, 09 Dec 2026 12:19:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "媒体获悉当局计划扩大燃料进口能力"
+    },
+    {
+      "title": "Названы отрасли с наибольшим дефицитом кадров",
+      "link": "https://lenta.ru/news/2026/12/09/nazvany-otrasli-s-naibolshim-defitsitom-kadrov/",
+      "source": "Lenta",
+      "pubDate": "Wed, 09 Dec 2026 12:08:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "人才短缺最严重的行业被评为"
+    },
+    {
+      "title": "Раскрыто препятствие по поставкам Украине ракет для ЗРК Patriot",
+      "link": "https://lenta.ru/news/2026/12/09/raskryto-prepyatstvie-po-postavkam-ukraine-raket-dlya-zrk-patriot/",
+      "source": "Lenta",
+      "pubDate": "Wed, 09 Dec 2026 11:58:21 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "向乌克兰供应爱国者防空系统导弹的障碍已经揭晓"
+    },
+    {
+      "title": "Перечислены сферы с самым высоким спросом на сотрудников в России",
+      "link": "https://lenta.ru/news/2026/12/08/defitsitom-kadrov/",
+      "source": "Lenta",
+      "pubDate": "Wed, 09 Dec 2026 11:39:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯对员工需求最高的地区列出"
+    },
+    {
+      "title": "Приток средств в розничные ПИФы в ноябре сократился в 2,4 раза",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/09/1419171-pritok-sredstv",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 09:17:26 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "11月零售共同基金资金流入减少2.4倍"
+    },
+    {
+      "title": "Состояние семьи Трампа снизилось на $700 млн",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/09/1419166-sostoyanie-semi-trampa",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 08:30:20 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "特朗普家族财富缩水7亿美元"
     },
     {
       "title": "New Scientist: Эль-Ниньо грозит миру дефицитом пива, кофе и шоколада",
@@ -161,29 +259,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "《新科学家》：厄尔尼诺现象可能导致全球啤酒、咖啡和巧克力短缺"
-    },
-    {
-      "title": "Популярный блогер из Италии назвал «самое русское» слово",
-      "link": "https://lenta.ru/news/2026/12/08/populyarnyy-bloger-iz-italii-nazval/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 22:15:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "意大利知名博主评选出“最俄式”的词语"
-    },
-    {
-      "title": "Проктолог предупредила об опасности популярного домашнего способа лечения геморроя",
-      "link": "https://lenta.ru/news/2026/12/08/proktolog-predupredila-ob-opasnosti-populyarnogo-domashnego-sposoba-lecheniya-gemorroya/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 20:32:31 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "肛肠科医生警告称，一种流行的痔疮居家治疗方法存在危险"
+      "titleZh": "新科学家：厄尔尼诺现象威胁世界啤酒、咖啡和巧克力短缺"
     },
     {
       "title": "Посольство РФ: новые поставки Storm Shadow Украине затянут урегулирование",
@@ -194,40 +270,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯大使馆：向乌克兰再次供应“风暴之影”导弹将拖延和平进程"
-    },
-    {
-      "title": "Названо условие снижения инфляции в России до четырех процентов",
-      "link": "https://lenta.ru/news/2026/12/08/nazvano-uslovie-snizheniya-inflyatsii-v-rossii-do-chetyreh-protsentov/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 19:22:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯将通胀率降至4%的条件已确定"
-    },
-    {
-      "title": "Авторынок европейской страны сдался под натиском китайских машин",
-      "link": "https://lenta.ru/news/2026/12/08/avtorynok-evropeyskoy-strany-sdalsya-pod-natiskom-kitayskih-mashin/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 19:13:00 +0300",
-      "summary": "",
-      "tags": [
-        "中俄贸易"
-      ],
-      "titleZh": "一个欧洲国家的汽车市场在中国汽车的冲击下屈服了"
-    },
-    {
-      "title": "В России оценили опасность распространения вируса Йезо среди детей",
-      "link": "https://lenta.ru/news/2026/12/08/v-rossii-otsenili-opasnost-rasprostraneniya-virusa-yezo-sredi-detey/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 19:11:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯评估了耶佐病毒在儿童中传播的风险"
+      "titleZh": "俄罗斯大使馆：向乌克兰提供“风暴之影”新物资将推迟解决方案"
     },
     {
       "title": "США увеличили импорт российских удобрений почти на 22%",
@@ -238,51 +281,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "美国将俄罗斯化肥进口量增加了近22%"
-    },
-    {
-      "title": "Ford зарегистрировал в России три товарных знака",
-      "link": "https://lenta.ru/news/2026/12/08/ford-zaregistriroval-v-rossii-tri-tovarnyh-znaka/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 18:47:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "福特在俄罗斯注册了三个商标"
-    },
-    {
-      "title": "Большой театр сделал заявление о продаже билетов на «Щелкунчика»",
-      "link": "https://lenta.ru/news/2026/12/08/bolshoy-teatr-sdelal-zayavlenie-o-prodazhe-biletov-na-schelkunchika/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 18:42:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "莫斯科大剧院就《胡桃夹子》的门票销售发表声明"
-    },
-    {
-      "title": "Volkswagen решил сэкономить на разработке нового поколения популярной машины",
-      "link": "https://lenta.ru/news/2026/12/08/volkswagen-reshil-sekonomit-na-razrabotke-novogo-pokoleniya-populyarnoy-mashiny/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 18:26:57 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "大众汽车决定在开发新一代热门车型方面节省成本。"
-    },
-    {
-      "title": "Haval прекратил продажи одной модели в России",
-      "link": "https://lenta.ru/news/2026/12/08/haval-prekratil-prodazhi-odnoy-modeli-v-rossii/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 18:07:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "哈弗停止在俄罗斯销售一款车型"
+      "titleZh": "美国对俄罗斯化肥的进口增加了近22%"
     },
     {
       "title": "Пользователи Max смогут покупать товары из публикаций авторов каналов",
@@ -293,7 +292,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "Max 用户将能够从频道作者的帖子中购买商品。"
+      "titleZh": "Max 用户将能够从频道作者的出版物中购买产品"
     },
     {
       "title": "«Интер РАО» начало производство лопаток для турбин большой мощности",
@@ -304,18 +303,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "“Inter RAO”公司开始生产用于大功率涡轮机的叶片"
-    },
-    {
-      "title": "Торговля России с арабской страной снизилась",
-      "link": "https://lenta.ru/news/2026/12/08/torgovlya-rossii-s-arabskoy-stranoy-snizilas/",
-      "source": "Lenta",
-      "pubDate": "Tue, 08 Dec 2026 17:28:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯与阿拉伯国家的贸易额下降"
+      "titleZh": "Inter RAO 开始生产大功率涡轮机叶片"
     },
     {
       "title": "Wildberries осуществила третий транш добровольных выплат пострадавшим продавцам",
@@ -326,7 +314,7 @@
       "tags": [
         "Wildberries"
       ],
-      "titleZh": "Wildberries已向受影响的卖家发放第三批自愿赔偿款。"
+      "titleZh": "Wildberry 向受影响的卖家提供了第三笔自愿付款"
     },
     {
       "title": "За 11 месяцев Россия экспортировала 60 млн тонн зерна",
@@ -337,7 +325,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "11个月内，俄罗斯出口了6000万吨粮食。"
+      "titleZh": "11个月俄罗斯出口粮食6000万吨"
     },
     {
       "title": "Новый бизнес лизинговых компаний сократился на 0,9% с начала 2026 года",
@@ -348,7 +336,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "自2026年初以来，租赁公司的新业务量下降了0.9%。"
+      "titleZh": "2026年初以来租赁公司新业务下降0.9%"
     },
     {
       "title": "Производство алкоголя в РФ за 11 месяцев сократилось на 8,3%",
@@ -359,106 +347,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯联邦11个月的酒精产量下降了8.3%"
-    },
-    {
-      "title": "Путин разрешил вводить временное управление частными дата-центрами",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/07/1418772-vremennoe-upravlenie",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 07 Dec 2026 19:49:50 +0300",
-      "summary": "Коммерческие ЦОДы должны резервировать 10% мощностей, которые могут быть использованы по решению властей",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "普京批准对私有数据中心实施临时管理"
-    },
-    {
-      "title": "Совет директоров «Циана» рекомендовал принять предложение «Т-технологий»",
-      "link": "https://www.vedomosti.ru/investments/news/2026/12/07/1418752-tsiana-t-tehnologii",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 07 Dec 2026 18:37:38 +0300",
-      "summary": "Оферта предусматривает выкуп как минимум 50% компании плюс одна акция",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "“齐安”董事会建议接受“T-技术”的要约。"
-    },
-    {
-      "title": "Минпромторг распространит льготный лизинг на трамваи и грузовые вагоны",
-      "link": "https://www.vedomosti.ru/economics/news/2026/12/07/1418740-lgotnii-lizing",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 07 Dec 2026 18:13:02 +0300",
-      "summary": "Скидка на трамвай составит 11,4%",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "工业和贸易部将把优惠租赁扩展至有轨电车和货运车厢"
-    },
-    {
-      "title": "Путин поручил распростанить «Время героев» на бойцов без высшего образования",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/07/1418737-vremya-geroev",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 07 Dec 2026 18:01:43 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "普京指示将“英雄时代”计划的覆盖范围扩大至未接受过高等教育的战斗人员"
-    },
-    {
-      "title": "Международные резервы России в ноябре сократились на 4,69%",
-      "link": "https://www.vedomosti.ru/economics/news/2026/12/07/1418708-mezhdunarodnie-rezervi",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 07 Dec 2026 16:24:15 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "11月俄罗斯国际储备下降4.69%"
-    },
-    {
-      "title": "«Газпром»: запасы газа в хранилищах Европы снизились до 61,3%",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/07/1418684-zapasi-gaza",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 07 Dec 2026 15:39:34 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "“俄罗斯天然气工业股份公司”：欧洲天然气储存设施的储气量降至61.3%"
-    },
-    {
-      "title": "Росимущество выбрало организатора продажи пакета «Совкомфлота»",
-      "link": "https://www.vedomosti.ru/investments/news/2026/12/07/1418625-organizatora-prodazhi",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 07 Dec 2026 14:42:23 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯联邦财产管理局选定了“索夫康”股份包的出售组织方"
-    },
-    {
-      "title": "Посольство РФ во Франции запросит разъяснения по планам сократить выдачу виз",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/07/1418617-sokratit-vidachu-viz",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 07 Dec 2026 13:40:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯驻法国大使馆将要求就削减签证发放计划作出解释"
-    },
-    {
-      "title": "Чернышенко заявил об устранении нехватки мест в яслях",
-      "link": "https://www.vedomosti.ru/society/news/2026/12/07/1418606-nehvatki-mest-yaslyah",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 07 Dec 2026 13:11:42 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "切尔内申科表示将解决托儿所学位不足的问题"
+      "titleZh": "俄罗斯联邦酒精产量11个月下降8.3%"
     }
   ]
 }
