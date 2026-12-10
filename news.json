@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-10T03:41:17.569Z",
-  "count": 24,
+  "updated": "2026-12-10T18:56:42.476Z",
+  "count": 37,
   "items": [
+    {
+      "title": "ЦБ ожидает роста дефицита ликвидности банков до 6,9–8,1 трлн рублей в 2027 году",
+      "link": "https://www.vedomosti.ru/finance/news/2026/12/10/1419869-tsb-ozhidaet-rosta-defitsita",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 20:10:47 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑",
+        "汇率"
+      ],
+      "titleZh": "俄罗斯央行预计，2027年银行流动性缺口将增至6.9万亿至8.1万亿卢布。"
+    },
+    {
+      "title": "Россиянина заказали за 500 тысяч рублей",
+      "link": "https://lenta.ru/news/2026/12/10/rossiyanina-obvinili-v-organizatsii-naemnogo-ubiystva/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 19:16:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑",
+        "汇率"
+      ],
+      "titleZh": "有人出价50万卢布雇凶杀害一名俄罗斯人。"
+    },
+    {
+      "title": "Китай резко увеличил поставки автомобилей на внешние рынки",
+      "link": "https://lenta.ru/news/2026/12/10/kitay-rezko-uvelichil-postavki-avtomobiley-na-vneshnie-rynki/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 16:23:06 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓",
+        "中俄贸易"
+      ],
+      "titleZh": "中国大幅增加对国外市场的汽车供应"
+    },
     {
       "title": "Официальный курс доллара снижен до 82 рублей",
       "link": "https://www.vedomosti.ru/finance/news/2026/12/09/1419379-kurs-dollara",
@@ -27,62 +63,290 @@
       "titleZh": "X5将发行两期债券，总规模为320亿卢布"
     },
     {
-      "title": "Минфин разместил ОФЗ выпуска 29030 в объеме 500 млрд рублей",
-      "link": "https://www.vedomosti.ru/investments/news/2026/12/09/1419300-minfin-razmestil",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 14:50:16 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓",
-        "汇率"
-      ],
-      "titleZh": "财政部发行了29030号OFZ，金额为5000亿卢布"
-    },
-    {
-      "title": "Глава Росприроднадзора обратилась к маркетплейсам из-за продажи редких животных",
-      "link": "https://www.vedomosti.ru/society/news/2026/12/09/1419156-glava-rosprirodnadzora-obratilas",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 06:57:06 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑",
-        "平台"
-      ],
-      "titleZh": "Rosprirodnadzor 的负责人转向市场出售稀有动物"
-    },
-    {
-      "title": "В Иране объявили выходной для снижения потребления топлива",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/08/1419025-v-irane-vihodnoi",
-      "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 16:51:59 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑",
-        "供给↓"
-      ],
-      "titleZh": "伊朗宣布放假以减少燃料消耗"
-    },
-    {
-      "title": "В ЕС введут цифровой евро для оплаты покупок и услуг в еврозоне",
-      "link": "https://ria.ru/20261210/es-2137377891.html",
+      "title": "Власти Цюриха в 2027 году сократят поддержку украинских беженцев",
+      "link": "https://ria.ru/20261210/tsyurikh-2137646993.html",
       "source": "RIA",
-      "pubDate": "Thu, 10 Dec 2026 06:13:30 +0300",
-      "summary": "",
-      "tags": [
-        "OZON"
-      ],
-      "titleZh": "欧盟将推出数字欧元来支付欧元区的购买和服务"
-    },
-    {
-      "title": "В НБКИ рассказали о сокращении среднего размера потребкредита",
-      "link": "https://ria.ru/20261210/potrebkredit-2137375596.html",
-      "source": "RIA",
-      "pubDate": "Thu, 10 Dec 2026 05:24:21 +0300",
+      "pubDate": "Thu, 10 Dec 2026 21:29:28 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "NBKI谈消费贷款平均规模下降"
+      "titleZh": "苏黎世当局将于2027年减少对乌克兰难民的支持"
+    },
+    {
+      "title": "У популярного комика произошла трагедия в семье",
+      "link": "https://lenta.ru/news/2026/12/10/u-populyarnogo-komika-proizoshla-tragediya-v-semie/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 21:21:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "一位受欢迎的喜剧演员遭遇家庭悲剧"
+    },
+    {
+      "title": "Пожар в Москве и взрыв дома в Новороссийске. Главные происшествия 10 декабря",
+      "link": "https://iz.ru/2217299/2026-12-10/pozhar-v-moskve-i-vzryv-doma-v-novorossiiske-glavnye-proisshestviia-10-dekabria",
+      "source": "Izvestia",
+      "pubDate": "Thu, 10 Dec 2026 21:10:00 +0300",
+      "summary": "<p dir=\"ltr\">В центре <a href=\"https://iz.ru/tag/moskva\">Москвы</a> 10 декабря произошел крупный пожар в производственном здании на территории бывшего завода имени Владимира Ильича в районе Павелецкого вокзала. Площадь в",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "莫斯科火灾和新罗西斯克一所房屋爆炸。 12月10日主要事件"
+    },
+    {
+      "title": "Меры без задержки: Россия не откажется от экспорта зерна",
+      "link": "https://iz.ru/2217245/natalia-bashlykova/rossiya-ne-otkazhetsya-ot-ehksporta-zerna",
+      "source": "Izvestia",
+      "pubDate": "Thu, 10 Dec 2026 21:01:01 +0300",
+      "summary": "Владимир Путин пообещал аграриям сохранить рынки сбыта, пролонгировать действующие льготы и ввести новые",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "措施刻不容缓：俄罗斯不会放弃粮食出口"
+    },
+    {
+      "title": "Глава СК России отреагировал на жалобы россиян Путину о нехватке жизненно важных лекарств",
+      "link": "https://lenta.ru/news/2026/12/10/glava-sk-rossii-reagiroval-na-zhaloby-rossiyan-putinu-o-nehvatke-zhiznenno-vazhnyh-lekarstv/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 18:25:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯调查委员会主席回应俄罗斯人向普京抱怨重要药品短缺"
+    },
+    {
+      "title": "«Группа Астра» планирует разместить дебютный выпуск облигаций",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/10/1419824-gruppa",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 18:03:12 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "阿斯特拉集团计划首次发行债券"
+    },
+    {
+      "title": "Андреасян пожаловался на бессонные ночи из-за популярности",
+      "link": "https://lenta.ru/news/2026/12/10/andreasyan-pozhalovalsya-na-bessonnye-nochi-iz-za-populyarnosti/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 17:18:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "安德烈亚扬 (Andreasyan) 抱怨因人气而失眠"
+    },
+    {
+      "title": "Раскрыт способ сократить расход электричества посредством посудомоечной машины",
+      "link": "https://lenta.ru/news/2026/12/10/dishwasher-economy/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 17:18:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "发现了一种使用洗碗机减少电力消耗的方法"
+    },
+    {
+      "title": "Россия резко снизила импорт одного вида автомобилей",
+      "link": "https://lenta.ru/news/2026/12/10/rossiya-rezko-snizila-import-odnogo-vida-avtomobiley/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 16:55:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯大幅减少某类汽车进口"
+    },
+    {
+      "title": "«Краснодар» направил «Фламенго» предложение по Карраскалю",
+      "link": "https://lenta.ru/news/2026/12/10/krasnodar-napravil-flamengo-predlozhenie-po-karraskalyu/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 16:36:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "克拉斯诺达尔向弗拉门戈队发送了卡拉斯卡尔的提案"
+    },
+    {
+      "title": "Путин ответил на предложение рэпера Macan составить ему плейлист",
+      "link": "https://lenta.ru/news/2026/12/10/putin-otvetil-na-predlozhenie-repera-macan-sostavit-emu-pleylist/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 16:31:26 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "普京回应说唱歌手 Macan 将他列入播放列表的提议"
+    },
+    {
+      "title": "Популярная российская певица показала фото из детства",
+      "link": "https://lenta.ru/news/2026/12/10/populyarnaya-rossiyskaya-pevitsa-pokazala-foto-iz-detstva/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 16:07:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯著名歌手展示了她童年的照片"
+    },
+    {
+      "title": "Capcom объявила о продажах Onimusha: Way of the Sword",
+      "link": "https://lenta.ru/news/2026/12/10/onimusha-way-of-the-sword/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 15:58:32 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "卡普空宣布发售《鬼武者：剑道》"
+    },
+    {
+      "title": "Россия покажет наиболее востребованный истребитель во Вьетнаме",
+      "link": "https://lenta.ru/news/2026/12/10/rossiya-pokazhet-naibolee-vostrebovannyy-istrebitel-vo-vietname/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 15:55:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯将展示越南最受欢迎的战斗机"
+    },
+    {
+      "title": "Путин заявил, что его раздражает затягивание сроков выпуска самолетов",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/10/1419773-zatyagivanie-srokov",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 15:47:53 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "普京表示，他对飞机生产延误感到恼火"
+    },
+    {
+      "title": "Macan спросил Путина о законе и справедливости",
+      "link": "https://lenta.ru/news/2026/12/10/macan-sprosil-putina-o-zakone-i-spravedlivosti/",
+      "source": "Lenta",
+      "pubDate": "Thu, 10 Dec 2026 15:47:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "马坎向普京询问法律和正义"
+    },
+    {
+      "title": "Путин: Иран отказался покупать системы ПВО у России",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/10/1419755-iran-pvo",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 15:18:31 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "普京：伊朗拒绝从俄罗斯购买防空系统"
+    },
+    {
+      "title": "Путин предложил «притащить» завод по сжижению газа на Аляску",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/10/1419727-putin-predlozhil-pritaschit",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 14:26:59 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "普京提议将天然气液化厂“带到”阿拉斯加"
+    },
+    {
+      "title": "Путин: в районных поликлиниках наблюдается серьезный дефицит врачей",
+      "link": "https://www.vedomosti.ru/society/news/2026/12/10/1419713-defitsit-vrachei",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 14:04:49 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "普京：地区诊所医生严重短缺"
+    },
+    {
+      "title": "Путин ответил на предложение пригласить Меланию Трамп на работу в Россию",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/10/1419700-putin-otvetil",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 13:45:50 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "普京回应邀请梅拉尼娅·特朗普赴俄工作提议"
+    },
+    {
+      "title": "В здании бывшего завода на юге Москвы произошел пожар площадью в 600 кв. м",
+      "link": "https://www.vedomosti.ru/society/news/2026/12/10/1419617-zdanii-bivshego-zavoda",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 11:29:32 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "莫斯科南部一栋旧厂房发生火灾，面积达600平方米。米"
+    },
+    {
+      "title": "Совет директоров ЦБ включил несколько выпусков облигаций в ломбардный список",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/10/1419608-lombardnii-spisok",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 11:07:10 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "央行董事会将多只债券纳入伦巴底名单"
+    },
+    {
+      "title": "Уровень запасов газа в хранилищах Европы опустился ниже 60%",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/10/1419607-uroven-zapasov-gaza",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 11:01:03 +0300",
+      "summary": "Запрет ЕС на импорт российского СПГ вступает с 1 января",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "欧洲储存设施天然气储量水平已降至60%以下"
+    },
+    {
+      "title": "Nvidia снизила оклад Хуанга до $1 в год",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/10/1419586-oklad-huanga",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 09:19:28 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "Nvidia 将黄的工资削减至每年 1 美元"
+    },
+    {
+      "title": "Армия России ударила по заводу химической продукции в Черниговской области",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/10/1419581-armiya-udarila",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 08:36:20 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄军袭击切尔尼戈夫地区一座化工厂"
+    },
+    {
+      "title": "Пять объединений садоводов попросили ограничить импорт яблок",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/10/1419576-import-yablok",
+      "source": "Vedomosti",
+      "pubDate": "Thu, 10 Dec 2026 07:35:09 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "五个园丁协会要求限制苹果进口"
     },
     {
       "title": "Эстония ограничила право граждан РФ и Белоруссии покупать недвижимость в стране",
@@ -115,7 +379,7 @@
       "tags": [
         "Wildberries"
       ],
-      "titleZh": "Wildberry 将向另外 30,000 名卖家支付无人机攻击赔偿"
+      "titleZh": "Wildberry 将向另外 3 万卖家支付无人机攻击赔偿"
     },
     {
       "title": "Росстат: доля россиян за чертой бедности снизилась до 6,4%",
@@ -149,127 +413,6 @@
         "供给↓"
       ],
       "titleZh": "戈利科娃：36.5%的大学毕业生从事不需要文凭的职位"
-    },
-    {
-      "title": "Вологодские предприятия «Сегежи» нарастят мощности",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/09/1419323-vologodskie-predpriyatiya",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 15:54:50 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "沃洛格达省塞格扎企业将增加产能"
-    },
-    {
-      "title": "«Фосагро» начало размещение допвыпуска замещающих облигаций серии ЗО28-Д",
-      "link": "https://www.vedomosti.ru/investments/news/2026/12/09/1419249-razmeschenie-dopvipuska",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 12:35:18 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "Phosagro 已开始增发 ZO28-D 系列替代债券"
-    },
-    {
-      "title": "Приток средств в розничные ПИФы в ноябре сократился в 2,4 раза",
-      "link": "https://www.vedomosti.ru/investments/news/2026/12/09/1419171-pritok-sredstv",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 09:17:26 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "11月零售共同基金资金流入减少2.4倍"
-    },
-    {
-      "title": "Состояние семьи Трампа снизилось на $700 млн",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/09/1419166-sostoyanie-semi-trampa",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 08:30:20 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "特朗普家族财富缩水7亿美元"
-    },
-    {
-      "title": "New Scientist: Эль-Ниньо грозит миру дефицитом пива, кофе и шоколада",
-      "link": "https://www.vedomosti.ru/society/news/2026/12/09/1419140-defitsitom-piva",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 00:23:12 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "新科学家：厄尔尼诺现象威胁世界啤酒、咖啡和巧克力短缺"
-    },
-    {
-      "title": "Посольство РФ: новые поставки Storm Shadow Украине затянут урегулирование",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/08/1419088-postavki-storm-shadow",
-      "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 20:03:40 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯大使馆：向乌克兰提供“风暴之影”新物资将推迟解决方案"
-    },
-    {
-      "title": "США увеличили импорт российских удобрений почти на 22%",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/08/1419070-import-rossiiskih-udobrenii",
-      "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 18:59:45 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "美国对俄罗斯化肥的进口增加了近22%"
-    },
-    {
-      "title": "Пользователи Max смогут покупать товары из публикаций авторов каналов",
-      "link": "https://www.vedomosti.ru/technology/news/2026/12/08/1419048-polzovateli-max",
-      "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 17:54:34 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "Max 用户将能够从频道作者的出版物中购买产品"
-    },
-    {
-      "title": "«Интер РАО» начало производство лопаток для турбин большой мощности",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/08/1419035-inter-rao-proizvodstvo",
-      "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 17:31:20 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "Inter RAO 开始生产大功率涡轮机叶片"
-    },
-    {
-      "title": "Wildberries осуществила третий транш добровольных выплат пострадавшим продавцам",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/08/1418741-wildberries-tretii-transh",
-      "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 16:00:00 +0300",
-      "summary": "",
-      "tags": [
-        "Wildberries"
-      ],
-      "titleZh": "Wildberry 向受影响的卖家提供了第三笔自愿付款"
-    },
-    {
-      "title": "За 11 месяцев Россия экспортировала 60 млн тонн зерна",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/08/1418984-rossiya-eksportirovala",
-      "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 15:28:29 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "11个月俄罗斯出口粮食6000万吨"
     }
   ]
 }
