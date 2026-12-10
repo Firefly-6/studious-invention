@@ -1,19 +1,30 @@
 {
-  "updated": "2026-12-09T12:42:33.720Z",
-  "count": 31,
+  "updated": "2026-12-10T03:41:17.569Z",
+  "count": 24,
   "items": [
     {
-      "title": "«Ингосстрах» завершил выплаты продавцам Ozon за поврежденные товары",
-      "link": "https://www.vedomosti.ru/finance/news/2026/12/08/1418970-ingosstrah-zavershil-viplati",
+      "title": "Официальный курс доллара снижен до 82 рублей",
+      "link": "https://www.vedomosti.ru/finance/news/2026/12/09/1419379-kurs-dollara",
       "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 15:05:22 +0300",
-      "summary": "Страховая компания направила селлерам 11 млрд рублей",
+      "pubDate": "Wed, 09 Dec 2026 18:31:10 +0300",
+      "summary": "",
       "tags": [
-        "需求↑",
-        "OZON",
+        "供给↓",
         "汇率"
       ],
-      "titleZh": "Ingosstrakh 已完成向 Ozon 卖家支付损坏商品的款项"
+      "titleZh": "官方美元汇率已降至82卢布"
+    },
+    {
+      "title": "Х5 разместит два выпуска облигаций общим объемом 32 млрд рублей",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/09/1419369-h5-razmestit",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 17:39:03 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓",
+        "汇率"
+      ],
+      "titleZh": "X5将发行两期债券，总规模为320亿卢布"
     },
     {
       "title": "Минфин разместил ОФЗ выпуска 29030 в объеме 500 млрд рублей",
@@ -26,18 +37,6 @@
         "汇率"
       ],
       "titleZh": "财政部发行了29030号OFZ，金额为5000亿卢布"
-    },
-    {
-      "title": "Валюта покупателя российского газа снова упала",
-      "link": "https://lenta.ru/news/2026/12/09/valyuta-pokupatelya-rossiyskogo-gaza-snova-upala/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 14:37:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑",
-        "汇率"
-      ],
-      "titleZh": "俄罗斯天然气买家的货币再次下跌"
     },
     {
       "title": "Глава Росприроднадзора обратилась к маркетплейсам из-за продажи редких животных",
@@ -64,114 +63,103 @@
       "titleZh": "伊朗宣布放假以减少燃料消耗"
     },
     {
-      "title": "Путин обсудил с Героем России Савинковым поставки БПЛА \"Лис\" в зону СВО",
-      "link": "https://ria.ru/20261209/putin-2137273808.html",
+      "title": "В ЕС введут цифровой евро для оплаты покупок и услуг в еврозоне",
+      "link": "https://ria.ru/20261210/es-2137377891.html",
       "source": "RIA",
-      "pubDate": "Wed, 09 Dec 2026 15:40:07 +0300",
+      "pubDate": "Thu, 10 Dec 2026 06:13:30 +0300",
       "summary": "",
       "tags": [
-        "供给↓"
+        "OZON"
       ],
-      "titleZh": "普京与俄罗斯英雄萨文科夫讨论向北方军区供应Lis无人机事宜"
+      "titleZh": "欧盟将推出数字欧元来支付欧元区的购买和服务"
     },
     {
-      "title": "Вирусолог оценил вероятность распространения вируса Йезо в России",
-      "link": "https://ria.ru/20261209/virusolog-2137273075.html",
+      "title": "В НБКИ рассказали о сокращении среднего размера потребкредита",
+      "link": "https://ria.ru/20261210/potrebkredit-2137375596.html",
       "source": "RIA",
-      "pubDate": "Wed, 09 Dec 2026 15:39:30 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "病毒学家评估了杰佐病毒在俄罗斯传播的可能性"
-    },
-    {
-      "title": "Россияне оценили тренд на ИИ-фотосессии для детей в детских садах",
-      "link": "https://iz.ru/2216161/rossiyane-ocenili-trend-na-II-fotosessii-dlya-detej-v-detskih-sadah",
-      "source": "Izvestia",
-      "pubDate": "Wed, 09 Dec 2026 15:13:28 +0300",
-      "summary": "<p>В российских детских садах набирают популярность фотосессии с применением искусственного интеллекта (ИИ), но результаты таких съемок всё чаще вызывают неоднозначную реакцию у родителей. Жительница Тюмени Ирина Саннико",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯人欣赏幼儿园儿童人工智能拍照趋势"
-    },
-    {
-      "title": "Дилеры спрогнозировали рекордные продажи машин в конце 2026 года",
-      "link": "https://lenta.ru/news/2026/12/09/dilery-sprognozirovali-rekordnye-prodazhi-mashin-v-kontse-2026-goda/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 14:58:11 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "经销商预测 2026 年底汽车销量将创历史新高"
-    },
-    {
-      "title": "Поэта Василину Орлову заочно приговорили к 7,5 года колонии",
-      "link": "https://iz.ru/2216157/poeta-vasilinu-orlovu-zaochno-prigovorili-k-75-goda-kolonii-izi",
-      "source": "Izvestia",
-      "pubDate": "Wed, 09 Dec 2026 14:45:59 +0300",
-      "summary": "<p>Суд заочно вынес обвинительный приговор прозаику и поэту Василине Орловой (признана в РФ иноагентом, внесена в перечень экстремистов и террористов) по делу о распространении фейков о Вооруженных силах (ВС) России. Об ",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "诗人瓦西里娜·奥尔洛娃被缺席判处 7.5 年监禁"
-    },
-    {
-      "title": "Ученые раскрыли связь сокращений сердца с его восстановлением",
-      "link": "https://iz.ru/2216145/uchenye-raskryli-sviaz-sokrashchenii-serdtca-s-ego-vosstanovleniem-izi",
-      "source": "Izvestia",
-      "pubDate": "Wed, 09 Dec 2026 14:44:53 +0300",
-      "summary": "<p>Ученые австралийского медицинского исследовательского института QIMR Berghofer обнаружили, что временное ослабление сокращений сердечных клеток может вновь запустить их деление в лабораторных моделях. Результаты помог",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "科学家发现心脏收缩与其恢复之间的联系"
-    },
-    {
-      "title": "В Британии пожаловались на лучшее оснащение экспортных Typhoon",
-      "link": "https://lenta.ru/news/2026/12/09/v-britanii-pozhalovalis-na-luchshee-osnaschenie-eksportnyh-typhoon/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 14:33:00 +0300",
+      "pubDate": "Thu, 10 Dec 2026 05:24:21 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "在英国，他们抱怨出口台风的更好装备"
+      "titleZh": "NBKI谈消费贷款平均规模下降"
     },
     {
-      "title": "Sony назвала крайний срок заказа дисков PlayStation",
-      "link": "https://lenta.ru/news/2026/12/09/ps-disc/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 13:46:48 +0300",
+      "title": "Эстония ограничила право граждан РФ и Белоруссии покупать недвижимость в стране",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/09/1419517-estoniya-ogranichila-pravo",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 21:17:25 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "索尼宣布 PlayStation 光盘订购截止日期"
+      "titleZh": "爱沙尼亚限制俄罗斯联邦和白俄罗斯公民在该国购买房地产的权利"
     },
     {
-      "title": "Россиян предупредили об опасности популярного новогоднего украшения",
-      "link": "https://lenta.ru/news/2026/12/09/rossiyan-predupredili-ob-opasnosti-populyarnogo-novogodnego-ukrasheniya/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 13:42:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯人警告流行新年装饰的危险"
-    },
-    {
-      "title": "Железнодорожные поставки ключевой российской агрокультуры резко выросли",
-      "link": "https://lenta.ru/news/2026/12/09/zheleznodorozhnye-postavki-klyuchevoy-rossiyskoy-agrokultury-rezko-vyrosli/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 13:41:00 +0300",
+      "title": "Минобороны Украины заявило о поставке дополнительных истребителей Mirage",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/09/1419516-minoboroni-ukraini",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 21:02:45 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯主要农作物的铁路运输量大幅增加"
+      "titleZh": "乌克兰国防部宣布交付更多幻影战斗机"
+    },
+    {
+      "title": "Wildberries выплатит компенсации за атаки БПЛА еще 30 000 продавцов",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/09/1419421-wildberries-kompensatsii",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 20:02:27 +0300",
+      "summary": "",
+      "tags": [
+        "Wildberries"
+      ],
+      "titleZh": "Wildberry 将向另外 30,000 名卖家支付无人机攻击赔偿"
+    },
+    {
+      "title": "Росстат: доля россиян за чертой бедности снизилась до 6,4%",
+      "link": "https://www.vedomosti.ru/economics/news/2026/12/09/1419408-za-chertoi-bednosti",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 19:32:32 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯统计局：俄罗斯贫困线以下人口比例已降至6.4%"
+    },
+    {
+      "title": "«Росатом» запустил первую очередь завода радиофармпрепаратов в Обнинске",
+      "link": "https://www.vedomosti.ru/society/news/2026/12/09/1419377-rosatom-zapustil",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 17:54:52 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯国家原子能公司 (Rosatom) 在奥布宁斯克启动了放射性药物工厂的第一阶段"
+    },
+    {
+      "title": "Голикова: 36,5% выпускников вузов работают на должностях, где не нужен диплом",
+      "link": "https://www.vedomosti.ru/society/news/2026/12/09/1419371-ne-nuzhen-diplom",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 17:32:32 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "戈利科娃：36.5%的大学毕业生从事不需要文凭的职位"
+    },
+    {
+      "title": "Вологодские предприятия «Сегежи» нарастят мощности",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/09/1419323-vologodskie-predpriyatiya",
+      "source": "Vedomosti",
+      "pubDate": "Wed, 09 Dec 2026 15:54:50 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "沃洛格达省塞格扎企业将增加产能"
     },
     {
       "title": "«Фосагро» начало размещение допвыпуска замещающих облигаций серии ЗО28-Д",
@@ -183,50 +171,6 @@
         "供给↓"
       ],
       "titleZh": "Phosagro 已开始增发 ZO28-D 系列替代债券"
-    },
-    {
-      "title": "СМИ узнали о планах властей расширить мощности для импорта топлива",
-      "link": "https://lenta.ru/news/2026/12/09/smi-uznali-o-planah-vlastey-rasshirit-moschnosti-dlya-importa-topliva/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 12:19:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "媒体获悉当局计划扩大燃料进口能力"
-    },
-    {
-      "title": "Названы отрасли с наибольшим дефицитом кадров",
-      "link": "https://lenta.ru/news/2026/12/09/nazvany-otrasli-s-naibolshim-defitsitom-kadrov/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 12:08:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "人才短缺最严重的行业被评为"
-    },
-    {
-      "title": "Раскрыто препятствие по поставкам Украине ракет для ЗРК Patriot",
-      "link": "https://lenta.ru/news/2026/12/09/raskryto-prepyatstvie-po-postavkam-ukraine-raket-dlya-zrk-patriot/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 11:58:21 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "向乌克兰供应爱国者防空系统导弹的障碍已经揭晓"
-    },
-    {
-      "title": "Перечислены сферы с самым высоким спросом на сотрудников в России",
-      "link": "https://lenta.ru/news/2026/12/08/defitsitom-kadrov/",
-      "source": "Lenta",
-      "pubDate": "Wed, 09 Dec 2026 11:39:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯对员工需求最高的地区列出"
     },
     {
       "title": "Приток средств в розничные ПИФы в ноябре сократился в 2,4 раза",
@@ -326,28 +270,6 @@
         "供给↓"
       ],
       "titleZh": "11个月俄罗斯出口粮食6000万吨"
-    },
-    {
-      "title": "Новый бизнес лизинговых компаний сократился на 0,9% с начала 2026 года",
-      "link": "https://www.vedomosti.ru/finance/news/2026/12/08/1418857-novii-biznes-lizingovih",
-      "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 10:14:01 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "2026年初以来租赁公司新业务下降0.9%"
-    },
-    {
-      "title": "Производство алкоголя в РФ за 11 месяцев сократилось на 8,3%",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/08/1418839-proizvodstvo-alkogolya",
-      "source": "Vedomosti",
-      "pubDate": "Tue, 08 Dec 2026 08:00:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯联邦酒精产量11个月下降8.3%"
     }
   ]
 }
