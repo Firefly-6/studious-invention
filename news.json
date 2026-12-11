@@ -1,7 +1,44 @@
 {
-  "updated": "2026-12-10T18:56:42.476Z",
-  "count": 37,
+  "updated": "2026-12-11T09:33:08.468Z",
+  "count": 25,
   "items": [
+    {
+      "title": "Популярный продукт резко подорожал из-за экстремальной погоды и сокращения урожая",
+      "link": "https://lenta.ru/news/2026/12/11/populyarnyy-produkt-rezko-podorozhal-iz-za-ekstremalnoy-pogody-i-sokrascheniya-urozhaya/",
+      "source": "Lenta",
+      "pubDate": "Fri, 11 Dec 2026 12:07:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑",
+        "供给↓",
+        "价格"
+      ],
+      "titleZh": "由于极端天气和收成减少，一种受欢迎的产品价格大幅上涨"
+    },
+    {
+      "title": "Реальный эффективный курс рубля за 11 месяцев снизился на 2,4%",
+      "link": "https://www.vedomosti.ru/finance/news/2026/12/11/1419990-kurs-rublya",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 11 Dec 2026 11:08:37 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓",
+        "汇率"
+      ],
+      "titleZh": "卢布实际有效汇率11个月下降2.4%"
+    },
+    {
+      "title": "Цены на нефть Brent и WTI снизились более чем на 2%",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/11/1419964-brent-i-wti",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 11 Dec 2026 09:29:52 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓",
+        "价格"
+      ],
+      "titleZh": "布伦特和WTI油价下跌超过2%"
+    },
     {
       "title": "ЦБ ожидает роста дефицита ликвидности банков до 6,9–8,1 трлн рублей в 2027 году",
       "link": "https://www.vedomosti.ru/finance/news/2026/12/10/1419869-tsb-ozhidaet-rosta-defitsita",
@@ -12,110 +49,128 @@
         "需求↑",
         "汇率"
       ],
-      "titleZh": "俄罗斯央行预计，2027年银行流动性缺口将增至6.9万亿至8.1万亿卢布。"
+      "titleZh": "央行预计2027年银行流动性赤字将增至6.9-8.1万亿卢布"
     },
     {
-      "title": "Россиянина заказали за 500 тысяч рублей",
-      "link": "https://lenta.ru/news/2026/12/10/rossiyanina-obvinili-v-organizatsii-naemnogo-ubiystva/",
+      "title": "Россиянин склонял подростков к употреблению газа и сам покупал им баллончики",
+      "link": "https://lenta.ru/news/2026/12/11/rossiyanin-ugovarival-podrostkov-vdyhat-bytovoy-gaz-i-pokupal-im-ballonchiki/",
       "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 19:16:00 +0300",
+      "pubDate": "Fri, 11 Dec 2026 12:19:01 +0300",
       "summary": "",
       "tags": [
-        "需求↑",
-        "汇率"
+        "需求↑"
       ],
-      "titleZh": "有人出价50万卢布雇凶杀害一名俄罗斯人。"
+      "titleZh": "俄罗斯人说服青少年使用天然气，并亲自给他们买了罐子"
     },
     {
-      "title": "Китай резко увеличил поставки автомобилей на внешние рынки",
-      "link": "https://lenta.ru/news/2026/12/10/kitay-rezko-uvelichil-postavki-avtomobiley-na-vneshnie-rynki/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 16:23:06 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓",
-        "中俄贸易"
-      ],
-      "titleZh": "中国大幅增加对国外市场的汽车供应"
-    },
-    {
-      "title": "Официальный курс доллара снижен до 82 рублей",
-      "link": "https://www.vedomosti.ru/finance/news/2026/12/09/1419379-kurs-dollara",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 18:31:10 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓",
-        "汇率"
-      ],
-      "titleZh": "官方美元汇率已降至82卢布"
-    },
-    {
-      "title": "Х5 разместит два выпуска облигаций общим объемом 32 млрд рублей",
-      "link": "https://www.vedomosti.ru/investments/news/2026/12/09/1419369-h5-razmestit",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 17:39:03 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓",
-        "汇率"
-      ],
-      "titleZh": "X5将发行两期债券，总规模为320亿卢布"
-    },
-    {
-      "title": "Власти Цюриха в 2027 году сократят поддержку украинских беженцев",
-      "link": "https://ria.ru/20261210/tsyurikh-2137646993.html",
+      "title": "Минфин заявил о снижении нефтегазовых доходов российского бюджета",
+      "link": "https://ria.ru/20261211/dohody-2137737886.html",
       "source": "RIA",
-      "pubDate": "Thu, 10 Dec 2026 21:29:28 +0300",
+      "pubDate": "Fri, 11 Dec 2026 12:17:22 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "苏黎世当局将于2027年减少对乌克兰难民的支持"
+      "titleZh": "财政部宣布减少俄罗斯预算石油和天然气收入"
     },
     {
-      "title": "У популярного комика произошла трагедия в семье",
-      "link": "https://lenta.ru/news/2026/12/10/u-populyarnogo-komika-proizoshla-tragediya-v-semie/",
+      "title": "В Москве выставили на продажу «Тигр»",
+      "link": "https://lenta.ru/news/2026/12/11/v-moskve-vystavili-na-prodazhu-tigr/",
       "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 21:21:00 +0300",
+      "pubDate": "Fri, 11 Dec 2026 12:09:00 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "一位受欢迎的喜剧演员遭遇家庭悲剧"
+      "titleZh": "老虎在莫斯科出售"
     },
     {
-      "title": "Пожар в Москве и взрыв дома в Новороссийске. Главные происшествия 10 декабря",
-      "link": "https://iz.ru/2217299/2026-12-10/pozhar-v-moskve-i-vzryv-doma-v-novorossiiske-glavnye-proisshestviia-10-dekabria",
-      "source": "Izvestia",
-      "pubDate": "Thu, 10 Dec 2026 21:10:00 +0300",
-      "summary": "<p dir=\"ltr\">В центре <a href=\"https://iz.ru/tag/moskva\">Москвы</a> 10 декабря произошел крупный пожар в производственном здании на территории бывшего завода имени Владимира Ильича в районе Павелецкого вокзала. Площадь в",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "莫斯科火灾和新罗西斯克一所房屋爆炸。 12月10日主要事件"
-    },
-    {
-      "title": "Меры без задержки: Россия не откажется от экспорта зерна",
-      "link": "https://iz.ru/2217245/natalia-bashlykova/rossiya-ne-otkazhetsya-ot-ehksporta-zerna",
-      "source": "Izvestia",
-      "pubDate": "Thu, 10 Dec 2026 21:01:01 +0300",
-      "summary": "Владимир Путин пообещал аграриям сохранить рынки сбыта, пролонгировать действующие льготы и ввести новые",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "措施刻不容缓：俄罗斯不会放弃粮食出口"
-    },
-    {
-      "title": "Глава СК России отреагировал на жалобы россиян Путину о нехватке жизненно важных лекарств",
-      "link": "https://lenta.ru/news/2026/12/10/glava-sk-rossii-reagiroval-na-zhaloby-rossiyan-putinu-o-nehvatke-zhiznenno-vazhnyh-lekarstv/",
+      "title": "Поставки российской древесины за рубеж заметно просели",
+      "link": "https://lenta.ru/news/2026/12/11/postavki-rossiyskoy-drevesiny-za-rubezh-zametno-proseli/",
       "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 18:25:00 +0300",
+      "pubDate": "Fri, 11 Dec 2026 12:00:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯木材海外供应量显着下降"
+    },
+    {
+      "title": "Российские войска ударили по мосту в Киеве и одной из ключевых эстакад на Днепре. Поражен завод, где собирают ракеты",
+      "link": "https://lenta.ru/news/2026/12/11/long-rossiyskie-voyska-udarili-po-mostu-v-kieve-i-odnoy-iz-klyuchevyh-estakad-na-dnepre-porazhen-zavod-gde-sobirayut-rakety/",
+      "source": "Lenta",
+      "pubDate": "Fri, 11 Dec 2026 11:18:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯军队袭击了基辅的一座桥梁和第聂伯河上的一座重要立交桥。组装导弹的工厂遭到袭击"
+    },
+    {
+      "title": "Лучший бомбардир Кубка России сравнил заработки в футболе и на складе маркетплейса",
+      "link": "https://lenta.ru/news/2026/12/11/luchshiy-bombardir-kubka-rossii-sravnil-zarabotki-v-futbole-i-na-sklade-marketpleysa/",
+      "source": "Lenta",
+      "pubDate": "Fri, 11 Dec 2026 10:39:00 +0300",
+      "summary": "",
+      "tags": [
+        "平台"
+      ],
+      "titleZh": "俄罗斯杯最佳射手比较了足球和市场仓库的收入"
+    },
+    {
+      "title": "Производство стали в России упало",
+      "link": "https://lenta.ru/news/2026/12/11/steel/",
+      "source": "Lenta",
+      "pubDate": "Fri, 11 Dec 2026 10:21:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯钢铁产量下降"
+    },
+    {
+      "title": "Популярный комик оголился на сцене и получил крупный штраф",
+      "link": "https://lenta.ru/news/2026/12/11/populyarnyy-komik-ogolilsya-na-stsene-i-poluchil-krupnyy-shtraf/",
+      "source": "Lenta",
+      "pubDate": "Fri, 11 Dec 2026 08:03:30 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "俄罗斯调查委员会主席回应俄罗斯人向普京抱怨重要药品短缺"
+      "titleZh": "人气喜剧演员登台裸露，被巨额罚款"
+    },
+    {
+      "title": "Развеян популярный миф об ускорении Wi-Fi",
+      "link": "https://lenta.ru/news/2026/12/11/wifi-coin/",
+      "source": "Lenta",
+      "pubDate": "Fri, 11 Dec 2026 07:46:19 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "关于 Wi-Fi 加速的流行神话已被消除"
+    },
+    {
+      "title": "ФАС и Минэнерго начали подготовку отдельной секции для продаж топлива на бирже",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/11/1419943-otdelnoi-sektsii",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 11 Dec 2026 07:12:20 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "FAS 和能源部开始为交易所的燃料销售准备一个单独的部分"
+    },
+    {
+      "title": "Раскрыта связь скрытого дефицита витамина с развитием деменции",
+      "link": "https://lenta.ru/news/2026/12/11/raskryta-svyaz-skrytogo-defitsita-vitamina-s-razvitiem-dementsii/",
+      "source": "Lenta",
+      "pubDate": "Fri, 11 Dec 2026 06:33:19 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "隐藏的维生素缺乏症与痴呆症发展之间的联系已被揭示"
     },
     {
       "title": "«Группа Астра» планирует разместить дебютный выпуск облигаций",
@@ -129,94 +184,6 @@
       "titleZh": "阿斯特拉集团计划首次发行债券"
     },
     {
-      "title": "Андреасян пожаловался на бессонные ночи из-за популярности",
-      "link": "https://lenta.ru/news/2026/12/10/andreasyan-pozhalovalsya-na-bessonnye-nochi-iz-za-populyarnosti/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 17:18:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "安德烈亚扬 (Andreasyan) 抱怨因人气而失眠"
-    },
-    {
-      "title": "Раскрыт способ сократить расход электричества посредством посудомоечной машины",
-      "link": "https://lenta.ru/news/2026/12/10/dishwasher-economy/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 17:18:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "发现了一种使用洗碗机减少电力消耗的方法"
-    },
-    {
-      "title": "Россия резко снизила импорт одного вида автомобилей",
-      "link": "https://lenta.ru/news/2026/12/10/rossiya-rezko-snizila-import-odnogo-vida-avtomobiley/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 16:55:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯大幅减少某类汽车进口"
-    },
-    {
-      "title": "«Краснодар» направил «Фламенго» предложение по Карраскалю",
-      "link": "https://lenta.ru/news/2026/12/10/krasnodar-napravil-flamengo-predlozhenie-po-karraskalyu/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 16:36:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "克拉斯诺达尔向弗拉门戈队发送了卡拉斯卡尔的提案"
-    },
-    {
-      "title": "Путин ответил на предложение рэпера Macan составить ему плейлист",
-      "link": "https://lenta.ru/news/2026/12/10/putin-otvetil-na-predlozhenie-repera-macan-sostavit-emu-pleylist/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 16:31:26 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "普京回应说唱歌手 Macan 将他列入播放列表的提议"
-    },
-    {
-      "title": "Популярная российская певица показала фото из детства",
-      "link": "https://lenta.ru/news/2026/12/10/populyarnaya-rossiyskaya-pevitsa-pokazala-foto-iz-detstva/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 16:07:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯著名歌手展示了她童年的照片"
-    },
-    {
-      "title": "Capcom объявила о продажах Onimusha: Way of the Sword",
-      "link": "https://lenta.ru/news/2026/12/10/onimusha-way-of-the-sword/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 15:58:32 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "卡普空宣布发售《鬼武者：剑道》"
-    },
-    {
-      "title": "Россия покажет наиболее востребованный истребитель во Вьетнаме",
-      "link": "https://lenta.ru/news/2026/12/10/rossiya-pokazhet-naibolee-vostrebovannyy-istrebitel-vo-vietname/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 15:55:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯将展示越南最受欢迎的战斗机"
-    },
-    {
       "title": "Путин заявил, что его раздражает затягивание сроков выпуска самолетов",
       "link": "https://www.vedomosti.ru/politics/news/2026/12/10/1419773-zatyagivanie-srokov",
       "source": "Vedomosti",
@@ -226,17 +193,6 @@
         "供给↓"
       ],
       "titleZh": "普京表示，他对飞机生产延误感到恼火"
-    },
-    {
-      "title": "Macan спросил Путина о законе и справедливости",
-      "link": "https://lenta.ru/news/2026/12/10/macan-sprosil-putina-o-zakone-i-spravedlivosti/",
-      "source": "Lenta",
-      "pubDate": "Thu, 10 Dec 2026 15:47:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "马坎向普京询问法律和正义"
     },
     {
       "title": "Путин: Иран отказался покупать системы ПВО у России",
@@ -325,94 +281,6 @@
         "供给↓"
       ],
       "titleZh": "Nvidia 将黄的工资削减至每年 1 美元"
-    },
-    {
-      "title": "Армия России ударила по заводу химической продукции в Черниговской области",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/10/1419581-armiya-udarila",
-      "source": "Vedomosti",
-      "pubDate": "Thu, 10 Dec 2026 08:36:20 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄军袭击切尔尼戈夫地区一座化工厂"
-    },
-    {
-      "title": "Пять объединений садоводов попросили ограничить импорт яблок",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/10/1419576-import-yablok",
-      "source": "Vedomosti",
-      "pubDate": "Thu, 10 Dec 2026 07:35:09 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "五个园丁协会要求限制苹果进口"
-    },
-    {
-      "title": "Эстония ограничила право граждан РФ и Белоруссии покупать недвижимость в стране",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/09/1419517-estoniya-ogranichila-pravo",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 21:17:25 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "爱沙尼亚限制俄罗斯联邦和白俄罗斯公民在该国购买房地产的权利"
-    },
-    {
-      "title": "Минобороны Украины заявило о поставке дополнительных истребителей Mirage",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/09/1419516-minoboroni-ukraini",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 21:02:45 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "乌克兰国防部宣布交付更多幻影战斗机"
-    },
-    {
-      "title": "Wildberries выплатит компенсации за атаки БПЛА еще 30 000 продавцов",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/09/1419421-wildberries-kompensatsii",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 20:02:27 +0300",
-      "summary": "",
-      "tags": [
-        "Wildberries"
-      ],
-      "titleZh": "Wildberry 将向另外 3 万卖家支付无人机攻击赔偿"
-    },
-    {
-      "title": "Росстат: доля россиян за чертой бедности снизилась до 6,4%",
-      "link": "https://www.vedomosti.ru/economics/news/2026/12/09/1419408-za-chertoi-bednosti",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 19:32:32 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯统计局：俄罗斯贫困线以下人口比例已降至6.4%"
-    },
-    {
-      "title": "«Росатом» запустил первую очередь завода радиофармпрепаратов в Обнинске",
-      "link": "https://www.vedomosti.ru/society/news/2026/12/09/1419377-rosatom-zapustil",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 17:54:52 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯国家原子能公司 (Rosatom) 在奥布宁斯克启动了放射性药物工厂的第一阶段"
-    },
-    {
-      "title": "Голикова: 36,5% выпускников вузов работают на должностях, где не нужен диплом",
-      "link": "https://www.vedomosti.ru/society/news/2026/12/09/1419371-ne-nuzhen-diplom",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 09 Dec 2026 17:32:32 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "戈利科娃：36.5%的大学毕业生从事不需要文凭的职位"
     }
   ]
 }
