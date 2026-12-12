@@ -1,19 +1,31 @@
 {
-  "updated": "2026-12-11T09:33:08.468Z",
-  "count": 25,
+  "updated": "2026-12-12T02:48:55.190Z",
+  "count": 21,
   "items": [
     {
-      "title": "Популярный продукт резко подорожал из-за экстремальной погоды и сокращения урожая",
-      "link": "https://lenta.ru/news/2026/12/11/populyarnyy-produkt-rezko-podorozhal-iz-za-ekstremalnoy-pogody-i-sokrascheniya-urozhaya/",
-      "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 12:07:00 +0300",
-      "summary": "",
+      "title": "Сахар стал самым подешевевшим продуктом в России в ноябре",
+      "link": "https://iz.ru/2218120/sakhar-stal-samym-podeshevevshim-produktom-v-rossii-v-noiabre-izi",
+      "source": "Izvestia",
+      "pubDate": "Sat, 12 Dec 2026 05:13:00 +0300",
+      "summary": "<p>Сахар в ноябре возглавил список продуктов, цены на которые снизились сильнее всего в России: за месяц он подешевел на 3,9%, до 78,5 рубля за 1 кг. Об этом сообщили 12 декабря в «Руспродсоюзе».</p><p>«Сахар стал самым ",
       "tags": [
-        "需求↑",
         "供给↓",
-        "价格"
+        "价格",
+        "汇率"
       ],
-      "titleZh": "由于极端天气和收成减少，一种受欢迎的产品价格大幅上涨"
+      "titleZh": "11月，糖成为俄罗斯价格降幅最大的产品。"
+    },
+    {
+      "title": "Reuters узнало о признании МВФ фактической неплатежеспособности Украины",
+      "link": "https://iz.ru/2218079/2026-12-12/reuters-uznalo-o-priznanii-mvf-fakticheskoi-neplatezhesposobnosti-ukrainy",
+      "source": "Izvestia",
+      "pubDate": "Sat, 12 Dec 2026 03:56:41 +0300",
+      "summary": "<p><a href=\"https://iz.ru/tag/ukraina\" target=\"_blank\">Украина</a> не может выпускать новые международные долговые обязательства, не нарушая правил устойчивости долга Международного валютного фонда (МВФ). Об этом 11 дека",
+      "tags": [
+        "供给↓",
+        "汇率"
+      ],
+      "titleZh": "路透社获悉，国际货币基金组织承认乌克兰事实上已无力偿债。"
     },
     {
       "title": "Реальный эффективный курс рубля за 11 месяцев снизился на 2,4%",
@@ -25,7 +37,7 @@
         "供给↓",
         "汇率"
       ],
-      "titleZh": "卢布实际有效汇率11个月下降2.4%"
+      "titleZh": "11个月来，卢布实际有效汇率下跌2.4%"
     },
     {
       "title": "Цены на нефть Brent и WTI снизились более чем на 2%",
@@ -37,7 +49,7 @@
         "供给↓",
         "价格"
       ],
-      "titleZh": "布伦特和WTI油价下跌超过2%"
+      "titleZh": "布伦特原油和WTI原油价格下跌超过2%"
     },
     {
       "title": "ЦБ ожидает роста дефицита ликвидности банков до 6,9–8,1 трлн рублей в 2027 году",
@@ -49,106 +61,139 @@
         "需求↑",
         "汇率"
       ],
-      "titleZh": "央行预计2027年银行流动性赤字将增至6.9-8.1万亿卢布"
+      "titleZh": "俄罗斯央行预计，2027年银行流动性缺口将增至6.9万亿至8.1万亿卢布。"
     },
     {
-      "title": "Россиянин склонял подростков к употреблению газа и сам покупал им баллончики",
-      "link": "https://lenta.ru/news/2026/12/11/rossiyanin-ugovarival-podrostkov-vdyhat-bytovoy-gaz-i-pokupal-im-ballonchiki/",
-      "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 12:19:01 +0300",
-      "summary": "",
+      "title": "Ветеринар назвал возможную причину смерти обезьяны Панча в Японии",
+      "link": "https://iz.ru/2218031/2026-12-12/veterinar-nazval-vozmozhnuiu-prichinu-smerti-obeziany-pancha-v-iaponii",
+      "source": "Izvestia",
+      "pubDate": "Sat, 12 Dec 2026 00:28:19 +0300",
+      "summary": "<p>Детеныш японской макаки по кличке Панч, получивший популярность в интернете благодаря вирусным роликам, мог умереть из-за заражения редкой разновидностью дизентерии — балантидиозом. Об этом 11 декабря заявил кинолог, ",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "俄罗斯人说服青少年使用天然气，并亲自给他们买了罐子"
+      "titleZh": "兽医指出了日本猴子潘查（Pancha）可能死因"
     },
     {
-      "title": "Минфин заявил о снижении нефтегазовых доходов российского бюджета",
-      "link": "https://ria.ru/20261211/dohody-2137737886.html",
-      "source": "RIA",
-      "pubDate": "Fri, 11 Dec 2026 12:17:22 +0300",
+      "title": "Зеленский поддержал предложенное Путиным перемирие",
+      "link": "https://lenta.ru/news/2026/12/11/zelenskiy-podderzhal-predlozhennoe-putinym-peremirie/",
+      "source": "Lenta",
+      "pubDate": "Fri, 11 Dec 2026 23:55:00 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "财政部宣布减少俄罗斯预算石油和天然气收入"
+      "titleZh": "泽连斯基支持普京提议的停火"
     },
     {
-      "title": "В Москве выставили на продажу «Тигр»",
-      "link": "https://lenta.ru/news/2026/12/11/v-moskve-vystavili-na-prodazhu-tigr/",
+      "title": "На Украине испугались темпов производства «Гераней»",
+      "link": "https://lenta.ru/news/2026/12/11/na-ukraine-ispugalis-tempov-proizvodstva-geraney/",
       "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 12:09:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "老虎在莫斯科出售"
-    },
-    {
-      "title": "Поставки российской древесины за рубеж заметно просели",
-      "link": "https://lenta.ru/news/2026/12/11/postavki-rossiyskoy-drevesiny-za-rubezh-zametno-proseli/",
-      "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 12:00:00 +0300",
+      "pubDate": "Fri, 11 Dec 2026 22:40:00 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯木材海外供应量显着下降"
+      "titleZh": "乌克兰对“天竺葵”的生产速度感到恐惧"
     },
     {
-      "title": "Российские войска ударили по мосту в Киеве и одной из ключевых эстакад на Днепре. Поражен завод, где собирают ракеты",
-      "link": "https://lenta.ru/news/2026/12/11/long-rossiyskie-voyska-udarili-po-mostu-v-kieve-i-odnoy-iz-klyuchevyh-estakad-na-dnepre-porazhen-zavod-gde-sobirayut-rakety/",
+      "title": "Определена мощность взрыва автомобиля с офицерами ВСУ в Киеве",
+      "link": "https://lenta.ru/news/2026/12/11/opredelena-moschnost-vzryva-avtomobilya-s-ofitserami-vsu-v-kieve/",
       "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 11:18:00 +0300",
+      "pubDate": "Fri, 11 Dec 2026 20:55:51 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯军队袭击了基辅的一座桥梁和第聂伯河上的一座重要立交桥。组装导弹的工厂遭到袭击"
+      "titleZh": "基辅载有乌克兰武装部队军官的汽车爆炸威力已确定。"
     },
     {
-      "title": "Лучший бомбардир Кубка России сравнил заработки в футболе и на складе маркетплейса",
-      "link": "https://lenta.ru/news/2026/12/11/luchshiy-bombardir-kubka-rossii-sravnil-zarabotki-v-futbole-i-na-sklade-marketpleysa/",
+      "title": "Путин поддержал касающееся тяжелобольных заключенных предложение",
+      "link": "https://lenta.ru/news/2026/12/11/putin-podderzhal-kasayuscheesya-tyazhelobolnyh-zaklyuchennyh-predlozhenie/",
       "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 10:39:00 +0300",
-      "summary": "",
-      "tags": [
-        "平台"
-      ],
-      "titleZh": "俄罗斯杯最佳射手比较了足球和市场仓库的收入"
-    },
-    {
-      "title": "Производство стали в России упало",
-      "link": "https://lenta.ru/news/2026/12/11/steel/",
-      "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 10:21:00 +0300",
+      "pubDate": "Fri, 11 Dec 2026 19:23:00 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯钢铁产量下降"
+      "titleZh": "普京支持有关重病囚犯的提议"
     },
     {
-      "title": "Популярный комик оголился на сцене и получил крупный штраф",
-      "link": "https://lenta.ru/news/2026/12/11/populyarnyy-komik-ogolilsya-na-stsene-i-poluchil-krupnyy-shtraf/",
+      "title": "Россиянка приехала на самый популярный пляж Бали и искупалась в мазуте",
+      "link": "https://lenta.ru/news/2026/12/11/rossiyanka-priehala-na-samyy-populyarnyy-plyazh-bali-i-iskupalas-v-mazute/",
       "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 08:03:30 +0300",
+      "pubDate": "Fri, 11 Dec 2026 19:09:00 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "人气喜剧演员登台裸露，被巨额罚款"
+      "titleZh": "一名俄罗斯女子来到巴厘岛最受欢迎的海滩，却在燃油中游泳。"
     },
     {
-      "title": "Развеян популярный миф об ускорении Wi-Fi",
-      "link": "https://lenta.ru/news/2026/12/11/wifi-coin/",
-      "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 07:46:19 +0300",
+      "title": "Новак: Россия расширит экспорт газа в Центральную Азию",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/11/1420226-rossiya-rasshirit-eksport",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 11 Dec 2026 19:07:18 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "诺瓦克：俄罗斯将扩大对中亚的天然气出口"
+    },
+    {
+      "title": "ФАС обязала «Черкизово» не сокращать поставки мяса птицы переработчикам",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/11/1420187-fas-obyazala",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 11 Dec 2026 17:42:20 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "联邦反垄断局责令切尔基佐沃集团不得减少向加工商供应的禽肉数量"
+    },
+    {
+      "title": "Ford зарегистрировал в России три товарных знака",
+      "link": "https://www.vedomosti.ru/auto/news/2026/12/11/1420099-ford-zaregistriroval",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 11 Dec 2026 15:04:44 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "关于 Wi-Fi 加速的流行神话已被消除"
+      "titleZh": "福特在俄罗斯注册了三个商标"
+    },
+    {
+      "title": "Основатель «Лукойла» заявил о блокировке средств от продажи зарубежных активов",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/11/1420072-prodazhi-aktivov",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 11 Dec 2026 13:52:22 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "卢克石油公司创始人宣布冻结出售海外资产所得款项"
+    },
+    {
+      "title": "Инвестпрограмма КТК в 2027 году сократится на 12%",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/11/1420061-investprogramma-ktk",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 11 Dec 2026 13:37:50 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "2027年，哈萨克斯坦-中国天然气管道（КТК）的投资计划将减少12%。"
+    },
+    {
+      "title": "Дефицит бюджета России за 11 месяцев составил 2% ВВП",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/11/1420029-defitsit-byudzheta",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 11 Dec 2026 12:37:57 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯11个月的预算赤字占GDP的2%"
     },
     {
       "title": "ФАС и Минэнерго начали подготовку отдельной секции для продаж топлива на бирже",
@@ -159,18 +204,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "FAS 和能源部开始为交易所的燃料销售准备一个单独的部分"
-    },
-    {
-      "title": "Раскрыта связь скрытого дефицита витамина с развитием деменции",
-      "link": "https://lenta.ru/news/2026/12/11/raskryta-svyaz-skrytogo-defitsita-vitamina-s-razvitiem-dementsii/",
-      "source": "Lenta",
-      "pubDate": "Fri, 11 Dec 2026 06:33:19 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "隐藏的维生素缺乏症与痴呆症发展之间的联系已被揭示"
+      "titleZh": "联邦反垄断局和能源部已开始着手准备在交易所进行燃料销售的独立板块"
     },
     {
       "title": "«Группа Астра» планирует разместить дебютный выпуск облигаций",
@@ -181,7 +215,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "阿斯特拉集团计划首次发行债券"
+      "titleZh": "“阿斯特拉集团”计划发行首批债券。"
     },
     {
       "title": "Путин заявил, что его раздражает затягивание сроков выпуска самолетов",
@@ -192,7 +226,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "普京表示，他对飞机生产延误感到恼火"
+      "titleZh": "普京表示，飞机交付时间的拖延让他感到恼火。"
     },
     {
       "title": "Путин: Иран отказался покупать системы ПВО у России",
@@ -203,84 +237,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "普京：伊朗拒绝从俄罗斯购买防空系统"
-    },
-    {
-      "title": "Путин предложил «притащить» завод по сжижению газа на Аляску",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/10/1419727-putin-predlozhil-pritaschit",
-      "source": "Vedomosti",
-      "pubDate": "Thu, 10 Dec 2026 14:26:59 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "普京提议将天然气液化厂“带到”阿拉斯加"
-    },
-    {
-      "title": "Путин: в районных поликлиниках наблюдается серьезный дефицит врачей",
-      "link": "https://www.vedomosti.ru/society/news/2026/12/10/1419713-defitsit-vrachei",
-      "source": "Vedomosti",
-      "pubDate": "Thu, 10 Dec 2026 14:04:49 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "普京：地区诊所医生严重短缺"
-    },
-    {
-      "title": "Путин ответил на предложение пригласить Меланию Трамп на работу в Россию",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/10/1419700-putin-otvetil",
-      "source": "Vedomosti",
-      "pubDate": "Thu, 10 Dec 2026 13:45:50 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "普京回应邀请梅拉尼娅·特朗普赴俄工作提议"
-    },
-    {
-      "title": "В здании бывшего завода на юге Москвы произошел пожар площадью в 600 кв. м",
-      "link": "https://www.vedomosti.ru/society/news/2026/12/10/1419617-zdanii-bivshego-zavoda",
-      "source": "Vedomosti",
-      "pubDate": "Thu, 10 Dec 2026 11:29:32 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "莫斯科南部一栋旧厂房发生火灾，面积达600平方米。米"
-    },
-    {
-      "title": "Совет директоров ЦБ включил несколько выпусков облигаций в ломбардный список",
-      "link": "https://www.vedomosti.ru/investments/news/2026/12/10/1419608-lombardnii-spisok",
-      "source": "Vedomosti",
-      "pubDate": "Thu, 10 Dec 2026 11:07:10 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "央行董事会将多只债券纳入伦巴底名单"
-    },
-    {
-      "title": "Уровень запасов газа в хранилищах Европы опустился ниже 60%",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/10/1419607-uroven-zapasov-gaza",
-      "source": "Vedomosti",
-      "pubDate": "Thu, 10 Dec 2026 11:01:03 +0300",
-      "summary": "Запрет ЕС на импорт российского СПГ вступает с 1 января",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "欧洲储存设施天然气储量水平已降至60%以下"
-    },
-    {
-      "title": "Nvidia снизила оклад Хуанга до $1 в год",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/10/1419586-oklad-huanga",
-      "source": "Vedomosti",
-      "pubDate": "Thu, 10 Dec 2026 09:19:28 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "Nvidia 将黄的工资削减至每年 1 美元"
+      "titleZh": "普京：伊朗拒绝购买俄罗斯的防空系统"
     }
   ]
 }
