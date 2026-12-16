@@ -1,18 +1,42 @@
 {
-  "updated": "2026-12-15T07:42:32.288Z",
-  "count": 28,
+  "updated": "2026-12-16T03:13:32.848Z",
+  "count": 30,
   "items": [
     {
-      "title": "Последствия взрыва на заводе в Сербии распространились на Европу",
-      "link": "https://lenta.ru/news/2026/12/15/posledstviya-vzryva-na-zavode-v-serbii-rasprostranilis-na-evropu/",
+      "title": "В Кремле отреагировали на предложение Макрона о снятии санкций с России",
+      "link": "https://lenta.ru/news/2026/12/15/v-kremle-otreagirovali-na-predlozhenie-makrona-o-snyatii-sanktsiy-s-rossii/",
       "source": "Lenta",
-      "pubDate": "Tue, 15 Dec 2026 10:30:51 +0300",
+      "pubDate": "Tue, 15 Dec 2026 22:20:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓",
+        "制裁"
+      ],
+      "titleZh": "克里姆林宫对马克龙提出的解除对俄制裁的建议作出回应"
+    },
+    {
+      "title": "Для маркетплейсов установят сроки на устранение нарушений в карточках товаров",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/15/1421011-kartochkah-tovarov",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 16:39:43 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑",
+        "平台"
+      ],
+      "titleZh": "将为电商平台设定纠正商品信息卡片违规行为的期限。"
+    },
+    {
+      "title": "FT: взрыв на заводе в Сербии усугубил дефицит боеприпасов в Европе",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/15/1420881-ft-vzriv-na-zavode",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 11:35:46 +0300",
       "summary": "",
       "tags": [
         "需求↑",
         "供给↓"
       ],
-      "titleZh": "塞尔维亚工厂爆炸的影响波及欧洲"
+      "titleZh": "英国《金融时报》：塞尔维亚工厂爆炸加剧了欧洲的弹药短缺"
     },
     {
       "title": "Reuters: взрыв на заводе в Сербии может привести к дефициту тротила в Европе",
@@ -27,83 +51,224 @@
       "titleZh": "路透社：塞尔维亚工厂爆炸可能导致欧洲TNT短缺"
     },
     {
-      "title": "СМИ: взрыв на оборонном заводе в Сербии грозит Европе дефицитом тротила",
-      "link": "https://ria.ru/20261215/vzryv-2138418945.html",
-      "source": "RIA",
-      "pubDate": "Tue, 15 Dec 2026 10:18:29 +0300",
+      "title": "Ученые объяснили рост числа людей с болью в пояснице во всём мире",
+      "link": "https://iz.ru/2219675/uchenye-obiasnili-rost-chisla-liudei-s-boliu-v-poiasnitce-vo-vsem-mire-izi",
+      "source": "Izvestia",
+      "pubDate": "Wed, 16 Dec 2026 04:30:00 +0300",
+      "summary": "<p dir=\"ltr\">Число людей, страдающих от боли в пояснице, в мире достигло 635 млн, хотя распространенность этого состояния с учетом возраста населения постепенно снижается. К такому выводу пришли авторы глобального исслед",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "科学家解释了全球腰痛患者人数增加的原因"
+    },
+    {
+      "title": "Снижение интереса зумеров к «вкусному кофе и корпоративам» объяснили",
+      "link": "https://lenta.ru/news/2026/12/16/snizhenie-interesa-zumerov-k-vkusnomu-kofe-i-korporativam-ob-yasnili/",
+      "source": "Lenta",
+      "pubDate": "Wed, 16 Dec 2026 04:22:59 +0300",
       "summary": "",
       "tags": [
-        "需求↑",
         "供给↓"
       ],
-      "titleZh": "媒体：塞尔维亚国防工厂爆炸事件可能导致欧洲出现TNT炸药短缺"
+      "titleZh": "Z世代对“美味咖啡和公司活动”兴趣下降的原因得到解释"
     },
     {
-      "title": "Новак указал на нехватку более 2 млрд баррелей нефти на мировом рынке",
-      "link": "https://iz.ru/2219137/2026-12-15/novak-ukazal-na-nekhvatku-bolee-2-mlrd-barrelei-nefti-na-mirovom-rynke",
+      "title": "Ученые обнаружили ранние признаки старения яйцеклеток",
+      "link": "https://iz.ru/2219736/uchenye-obnaruzhili-rannie-priznaki-stareniia-iaitcekletok-izi",
       "source": "Izvestia",
-      "pubDate": "Tue, 15 Dec 2026 09:45:00 +0300",
-      "summary": "<p>С начала конфликта на Ближнем Востоке мировой рынок недополучил более 2 млрд баррелей нефти из-за перебоев с поставками через Ормузский пролив. Об этом 15 декабря сообщил вице-премьер России Александр Новак.</p>",
+      "pubDate": "Wed, 16 Dec 2026 04:15:00 +0300",
+      "summary": "<p dir=\"ltr\">Ученые обнаружили, что возрастные изменения хромосом начинаются в женских яйцеклетках задолго до их выхода из яичников. Это может объяснить один из механизмов снижения качества яйцеклеток и фертильности с во",
       "tags": [
-        "需求↑",
         "供给↓"
       ],
-      "titleZh": "诺瓦克指出，世界市场上的石油供应短缺超过20亿桶。"
+      "titleZh": "科学家发现卵子老化的早期迹象"
     },
     {
-      "title": "Осужденный за изнасилование популярный комик пожаловался на один запрет в тюрьме",
-      "link": "https://lenta.ru/news/2026/12/15/osuzhdennyy-za-iznasilovanie-populyarnyy-komik-pozhalovalsya-na-odin-zapret-v-tyurme/",
+      "title": "Трамп обратился с предложением к Зеленскому",
+      "link": "https://lenta.ru/news/2026/12/16/tramp-obratilsya-s-predlozheniem-k-zelenskomu/",
       "source": "Lenta",
-      "pubDate": "Tue, 15 Dec 2026 10:21:00 +0300",
+      "pubDate": "Wed, 16 Dec 2026 03:46:09 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "特朗普向泽伦斯基提出了一项建议"
+    },
+    {
+      "title": "В РФ разработали материал для особо прочных деталей авиадвигателей",
+      "link": "https://iz.ru/2220137/2026-12-16/v-rf-razrabotali-material-dlia-osobo-prochnykh-detalei-aviadvigatelei",
+      "source": "Izvestia",
+      "pubDate": "Wed, 16 Dec 2026 01:30:00 +0300",
+      "summary": "<p>Инженеры МГТУ им. Н.Э. Баумана разрабатывают отечественный аналог импортного полимера, который используют при производстве композитных деталей авиационных двигателей. Добавка позволит в 2–2,5 раза повысить ударопрочно",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯联邦开发了一种用于特别坚固的飞机发动机部件的材料"
+    },
+    {
+      "title": "Лавров на саммите G20 озвучил предложение по трубопроводам",
+      "link": "https://lenta.ru/news/2026/12/15/lavrov-na-sammite-g20-ozvuchil-predlozhenie-po-truboprovodam/",
+      "source": "Lenta",
+      "pubDate": "Wed, 16 Dec 2026 00:48:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "拉夫罗夫在G20峰会上就管道问题提出建议"
+    },
+    {
+      "title": "ВС России нанесли массированный удар по заводу в Днепропетровске",
+      "link": "https://lenta.ru/news/2026/12/15/vs-rossii-nanesli-massirovannyy-udar-po-zavodu-v-dnepropetrovske/",
+      "source": "Lenta",
+      "pubDate": "Tue, 15 Dec 2026 22:47:50 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯空天军对第聂伯罗彼得罗夫斯克的一家工厂发动大规模空袭"
+    },
+    {
+      "title": "Мишустин: дефицит бюджета по итогам года ожидается на уровне 2,7% ВВП",
+      "link": "https://www.vedomosti.ru/economics/news/2026/12/15/1421109-defitsit-byudzheta",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 21:06:22 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "因强奸罪被判刑的知名喜剧演员抱怨监狱内的一项禁令"
+      "titleZh": "米舒斯京：预计全年预算赤字将达到GDP的2.7%"
     },
     {
-      "title": "General Atomics решила перезапустить производство беспилотников MQ-9 Reaper",
-      "link": "https://iz.ru/2219577/general-atomics-reshila-perezapustit-proizvodstvo-bespilotnikov-mq-9-reaper-izi",
-      "source": "Izvestia",
-      "pubDate": "Tue, 15 Dec 2026 10:14:00 +0300",
-      "summary": "<p>Американская компания General Atomics начала подготовку к возобновлению выпуска разведывательно-ударных беспилотников MQ-9 Reaper. Об этом 14 декабря сообщила газета <a href=\"https://www.wsj.com/politics/national-secu",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "通用原子公司决定重启 MQ-9 Reaper 无人机的生产"
-    },
-    {
-      "title": "Глава АвтоВАза Максим Соколов рассказал о роботизации компании",
-      "link": "https://iz.ru/2219584/2026-12-15/glava-avtovaza-maksim-sokolov-rasskazal-o-robotizatcii-kompanii",
-      "source": "Izvestia",
-      "pubDate": "Tue, 15 Dec 2026 09:51:35 +0300",
-      "summary": "<p>В производственном процессе в компании АвтоВАЗ задействованы около 1,6 тыс. Об этом в интервью ИС <a href=\"https://www.vesti.ru/article/4830428?ysclid=mxobb6g6yq504335585\">«Вести»</a> 15 декабря сообщил президент росс",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄国汽车制造商“俄国汽车”（AvtoVAZ）总裁马克西姆·索科洛夫（Maxim Sokolov）谈论了公司的机器人化。"
-    },
-    {
-      "title": "Россия резко увеличила поставки водки в постсоветскую страну",
-      "link": "https://lenta.ru/news/2026/12/15/rossiya-rezko-uvelichila-postavki-vodki-v-postsovetskuyu-stranu/",
+      "title": "Названа распространенная ошибка владельцев принтеров",
+      "link": "https://lenta.ru/news/2026/12/15/printers/",
       "source": "Lenta",
-      "pubDate": "Tue, 15 Dec 2026 09:42:00 +0300",
+      "pubDate": "Tue, 15 Dec 2026 20:37:53 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "揭示了打印机所有者常犯的一个错误"
+    },
+    {
+      "title": "Назван способствующий снижению уровня холестерина морепродукт",
+      "link": "https://lenta.ru/news/2026/12/15/nazvan-sposobstvuyuschiy-snizheniyu-urovnya-holesterina-moreprodukt/",
+      "source": "Lenta",
+      "pubDate": "Tue, 15 Dec 2026 19:55:00 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯大幅增加对该后苏联国家的伏特加供应量"
+      "titleZh": "海鲜被认为有助于降低胆固醇水平"
     },
     {
-      "title": "Новак заявил о сохранении механизмов оперативного регулирования рынка топлива",
-      "link": "https://iz.ru/2219156/2026-12-15/novak-zaiavil-o-sokhranenii-mekhanizmov-operativnogo-regulirovaniia-rynka-topliva",
-      "source": "Izvestia",
-      "pubDate": "Tue, 15 Dec 2026 09:30:00 +0300",
-      "summary": "<p dir=\"ltr\">Российские власти намерены постепенно восстановить рыночные механизмы регулирования топливной отрасли, сохранив возможность оперативного вмешательства при возникновении дефицита бензина и других видов моторн",
+      "title": "Tank снизил цену на внедорожник в России",
+      "link": "https://lenta.ru/news/2026/12/15/tank-snizil-tsenu-na-vnedorozhnik-v-rossii/",
+      "source": "Lenta",
+      "pubDate": "Tue, 15 Dec 2026 18:48:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "坦克品牌下调了其在俄罗斯的SUV售价"
+    },
+    {
+      "title": "Европе предсказали рекордный импорт одного энергоносителя",
+      "link": "https://lenta.ru/news/2026/12/15/evrope-predskazali-rekordnyy-import-odnogo-energonositelya/",
+      "source": "Lenta",
+      "pubDate": "Tue, 15 Dec 2026 18:35:25 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "欧洲预计一种能源载体的进口量创历史新高"
+    },
+    {
+      "title": "Х5: продажи новогодних салатов выросли уже в ноябре",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/15/1421004-prodazhi-novogodnih-salatov",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 16:29:17 +0300",
+      "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "诺瓦克表示将保留燃料市场快速监管机制"
+      "titleZh": "X5：11月份新年沙拉的销量已经增加"
+    },
+    {
+      "title": "Товарооборот России и Таиланда за девять месяцев вырос на 35,5%",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/15/1421006-tovarooborot-rossii-i-tailanda",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 16:28:39 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯与泰国贸易额九个月增长35.5%"
+    },
+    {
+      "title": "Товарооборот России и Индии за девять месяцев вырос почти на 26%",
+      "link": "https://www.vedomosti.ru/economics/news/2026/12/15/1420979-tovarooborot-rossii-i-indii",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 15:21:28 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯与印度之间前九个月的贸易额增长近26%"
+    },
+    {
+      "title": "Wildberries в тестовом режиме запустил сервис по поиску сотрудников для ПВЗ",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/15/1420937-poisku-sotrudnikov",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 13:39:11 +0300",
+      "summary": "",
+      "tags": [
+        "Wildberries"
+      ],
+      "titleZh": "Wildberry 在测试模式下推出了寻找接送点员工的服务"
+    },
+    {
+      "title": "Мосбиржа начала торги паями новых БПИФов от «Озон управление активами»",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/15/1420915-torgi-payami",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 12:47:48 +0300",
+      "summary": "",
+      "tags": [
+        "OZON"
+      ],
+      "titleZh": "莫斯科交易所开始交易 Ozon Asset Management 的新共同基金股票"
+    },
+    {
+      "title": "Компания владельца Alibaba была заказчиком чипов Nvidia",
+      "link": "https://www.vedomosti.ru/technology/news/2026/12/15/1420896-alibaba-nvidia",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 12:27:33 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "阿里巴巴老板的公司是英伟达芯片的客户"
+    },
+    {
+      "title": "Рост промышленного производства в Китае замедлился до 4,6%",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/15/1420864-promishlennogo-proizvodstva-kitae",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 11:24:05 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "中国工业生产增速放缓至4.6%"
+    },
+    {
+      "title": "Новак: власти обсуждают организацию биржевых торгов импортным топливом",
+      "link": "https://www.vedomosti.ru/economics/news/2026/12/15/1420842-vlasti-obsuzhdayut",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 15 Dec 2026 10:44:16 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "诺瓦克：当局正在讨论组织进口燃料的交易所交易"
     },
     {
       "title": "Продажи французского коньяка в России выросли на 7,1%",
@@ -114,18 +279,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "法国干邑白兰地在俄罗斯的销量增长了7.1%"
-    },
-    {
-      "title": "Правительство РФ ввело временный запрет на экспорт СУГ непроизводителями",
-      "link": "https://iz.ru/2219578/2026-12-15/pravitelstvo-rf-vvelo-vremennyi-zapret-na-eksport-sug-neproizvoditeliami",
-      "source": "Izvestia",
-      "pubDate": "Tue, 15 Dec 2026 09:23:21 +0300",
-      "summary": "<p>В России до конца апреля 2027 года действует временный запрет на экспорт сжиженного углеводородного газа (СУГ) для непроизводителей. Об этом 15 декабря сообщили в правительстве РФ.</p><p>«Экспорт сжиженного углеводоро",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯政府临时禁止非制造商出口液化石油气"
+      "titleZh": "法国干邑白兰地在俄罗斯的销量增长7.1%"
     },
     {
       "title": "Кабмин запретил экспорт сжиженных углеводородных газов для непроизводителей",
@@ -136,18 +290,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "内阁禁止非生产商出口液化烃气。"
-    },
-    {
-      "title": "От Кейт Мосс до Беллы Хадид: как модели превращают обувь в культурный феномен",
-      "link": "https://iz.ru/2219136/ot-keit-moss-do-belly-khadid-kak-modeli-prevrashchaiut-obuv-v-kulturnyi-fenomen-izi",
-      "source": "Izvestia",
-      "pubDate": "Tue, 15 Dec 2026 08:30:00 +0300",
-      "summary": "<p dir=\"ltr\">Почему спортивные кроссовки оказываются на подиумах, архивные модели возвращаются спустя десятилетия, а обычные резиновые сапоги становятся символом поколения? Руководитель товарной категории «Обувь» сервиса",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "从 Kate Moss 到 Bella Hadid：模特如何将鞋子变成一种文化现象"
+      "titleZh": "部长内阁禁止向非生产者出口液化烃气体"
     },
     {
       "title": "Запрет рекламы в Telegram и YouTube может сократить рынок рекламы у блогеров",
@@ -158,62 +301,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "禁止在Telegram和YouTube上投放广告可能会缩小博主的广告市场"
-    },
-    {
-      "title": "В США назвали слухи о глобальном отключении интернета способом наживы",
-      "link": "https://iz.ru/2219557/v-ssha-nazvali-slukhi-o-globalnom-otkliuchenii-interneta-sposobom-nazhivy-izi",
-      "source": "Izvestia",
-      "pubDate": "Tue, 15 Dec 2026 07:36:11 +0300",
-      "summary": "<p>Распространение слухов о предстоящем глобальном отключении интернета может быть способом извлечения финансовой выгоды за счет страхов населения. Об этом 15 декабря заявил эксперт по киберугрозам Чейз Каннингем, ранее ",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "在美国，有关全球互联网关闭的谣言被称为一种赚钱的方式"
-    },
-    {
-      "title": "Спрос россиян сместился в сторону магазинов низких цен",
-      "link": "https://lenta.ru/news/2026/12/15/spros-rossiyan-smestilsya-v-storonu-magazinov-nizkih-tsen/",
-      "source": "Lenta",
-      "pubDate": "Tue, 15 Dec 2026 07:31:03 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯需求已转向低价商店"
-    },
-    {
-      "title": "Спецпредставитель Путина одним предложением ответил на гневный пост Джонсона",
-      "link": "https://lenta.ru/news/2026/12/15/spetspredstavitel-putina-odnim-predlozheniem-otvetil-na-gnevnyy-post-dzhonsona/",
-      "source": "Lenta",
-      "pubDate": "Tue, 15 Dec 2026 03:09:12 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "普京的特别代表用一句话回应了约翰逊的愤怒帖文"
-    },
-    {
-      "title": "Необычная находка на распродаже развеселила пользователей сети",
-      "link": "https://lenta.ru/news/2026/12/15/neobychnaya-nahodka-na-rasprodazhe-razveselila-polzovateley-seti/",
-      "source": "Lenta",
-      "pubDate": "Tue, 15 Dec 2026 02:30:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "清仓甩卖中的一件奇葩商品逗乐了网友。"
-    },
-    {
-      "title": "Раскрыты неочевидные последствия употребления популярного вида масла",
-      "link": "https://lenta.ru/news/2026/12/15/raskryty-neochevidnye-posledstviya-upotrebleniya-populyarnogo-vida-masla/",
-      "source": "Lenta",
-      "pubDate": "Tue, 15 Dec 2026 00:31:14 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "揭示了使用一种常见食用油的非显性影响"
+      "titleZh": "禁止在 Telegram 和 YouTube 上投放广告可能会减少博主的广告市场"
     },
     {
       "title": "«Магнит» договорился о продаже 29,7% акций",
@@ -224,7 +312,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "“Magnit”连锁超市已就出售29.7%的股份达成协议"
+      "titleZh": "Magnit同意出售29.7%的股份"
     },
     {
       "title": "КЛВЗ «Кристалл» допустил техдефолт еще по одному выпуску облигаций",
@@ -247,72 +335,6 @@
         "供给↓"
       ],
       "titleZh": "泽连斯基：美国推迟向乌克兰供应NASAMS导弹"
-    },
-    {
-      "title": "США не ответили на предложение создать фонд по восстановлению после конфликта",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/14/1420577-ssha-ne-otreagirovali-na-predlozhenie",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 14 Dec 2026 12:50:51 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "美国未对设立冲突后重建基金的提议作出回应"
-    },
-    {
-      "title": "Спрос на имитированную красную икру вырос на 12% за год",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/14/1420539-spros-na-imitirovannuyu",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 14 Dec 2026 11:32:20 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "仿红鱼子酱需求同比增长12%"
-    },
-    {
-      "title": "В «Домодедово» введены временные ограничения на прием и выпуск самолетов",
-      "link": "https://www.vedomosti.ru/society/news/2026/12/13/1420468-v-domodedovo-ogranicheniya",
-      "source": "Vedomosti",
-      "pubDate": "Sun, 13 Dec 2026 22:48:28 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "多莫杰多沃对飞机进出实行临时限制"
-    },
-    {
-      "title": "Число погибших при взрыве на оборонном заводе в Сербии выросло до 14",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/13/1420466-chislo-pogibshih-viroslo",
-      "source": "Vedomosti",
-      "pubDate": "Sun, 13 Dec 2026 22:08:45 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "塞尔维亚军工企业爆炸事故死亡人数升至14人"
-    },
-    {
-      "title": "Сикорский: НАТО работает над предложением сбивать российские ракеты над Украиной",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/13/1420399-sikorskii-nato-rabotaet",
-      "source": "Vedomosti",
-      "pubDate": "Sun, 13 Dec 2026 14:30:38 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "西科斯基：北约正在研究击落乌克兰上空俄罗斯导弹的提议"
-    },
-    {
-      "title": "Forbes: состояние Эрика Трампа сократилось на 80% на фоне криптокраха",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/13/1420387-forbes-sostoyanie-erika-trampa",
-      "source": "Vedomosti",
-      "pubDate": "Sun, 13 Dec 2026 12:07:38 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "《福布斯》：在加密货币崩盘的背景下，埃里克·特朗普的财富缩水了80%"
     }
   ]
 }
