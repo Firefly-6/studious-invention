@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T15:09:08.012Z",
-  "count": 31,
+  "updated": "2026-12-18T19:42:53.849Z",
+  "count": 34,
   "items": [
     {
       "title": "Покупатели бумажных книг в интернете переходят на Ozon",
@@ -13,19 +13,19 @@
         "OZON",
         "平台"
       ],
-      "titleZh": "在网上购买纸质书籍的顾客正在转向Ozon。"
+      "titleZh": "互联网上的纸质图书买家转向 Ozon"
     },
     {
-      "title": "Крым присоединился к запрету торговли вейпами",
-      "link": "https://iz.ru/2221871/2026-12-18/krym-prisoedinilsia-k-zapretu-torgovli-veipami",
-      "source": "Izvestia",
-      "pubDate": "Fri, 18 Dec 2026 16:34:06 +0300",
-      "summary": "<p>В Крыму введут штрафы за розничную продажу электронных систем доставки никотина и жидкостей для них. Запрет будет действовать с 1 марта 2027 года до 1 марта 2032 года.</p><p>Как пишет ИА <a href=\"https://sevastopolmed",
+      "title": "Популярный российский бренд начал продавать трусы за 290 тысяч рублей",
+      "link": "https://lenta.ru/news/2026/12/18/populyarnyy-rossiyskiy-brend-nachal-prodavat-trusy-za-290-tysyach-rubley/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 20:25:00 +0300",
+      "summary": "",
       "tags": [
         "需求↑",
-        "物流"
+        "汇率"
       ],
-      "titleZh": "克里米亚加入禁止电子烟贸易的行列"
+      "titleZh": "俄罗斯热门品牌开始以29万卢布的价格出售内裤"
     },
     {
       "title": "Костин: доля валют недружественных стран в расчетах России снизилась до 10%",
@@ -37,7 +37,7 @@
         "供给↓",
         "汇率"
       ],
-      "titleZh": "科斯京：俄罗斯结算中不友好国家货币的占比已降至10%"
+      "titleZh": "科斯廷：不友好国家货币在俄罗斯计算中的份额已降至10%"
     },
     {
       "title": "Белоусов: поставки дефицитных средств поражения и боеприпасов выросли в 2,5 раза",
@@ -49,29 +49,139 @@
         "需求↑",
         "供给↓"
       ],
-      "titleZh": "别洛乌索夫：稀缺的打击武器和弹药的供应量增加了2.5倍"
+      "titleZh": "别洛乌索夫：稀缺武器弹药供应增加2.5倍"
     },
     {
-      "title": "Hyundai хочет зарегистрировать в России три товарных знака Genesis",
-      "link": "https://ria.ru/20261218/hyundai-2139590390.html",
-      "source": "RIA",
-      "pubDate": "Fri, 18 Dec 2026 17:58:53 +0300",
+      "title": "Украину уличили в перевозке военных грузов под видом экспорта",
+      "link": "https://lenta.ru/news/2026/12/18/ukrainu-ulichili-v-perevozke-voennyh-gruzov-pod-vidom-eksporta/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 22:17:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "乌克兰以出口为幌子运输军用货物被抓"
+    },
+    {
+      "title": "Россия представила в ООН материалы о морских практиках европейских стран",
+      "link": "https://iz.ru/2222125/2026-12-18/rossiia-predstavila-v-oon-materialy-o-morskikh-praktikakh-evropeiskikh-stran",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 21:45:51 +0300",
+      "summary": "<p>Постоянное представительство России при ООН распространило два документа с оценками ситуации в Черном море и действий европейских государств в отношении торговых судов. Об этом 18 декабря сообщили на <a href=\"https://",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯向联合国提交欧洲国家海事实践材料"
+    },
+    {
+      "title": "Врач назвала главную ошибку в зимнем уходе за кожей",
+      "link": "https://iz.ru/2222040/vrach-nazvala-glavnuiu-oshibku-v-zimnem-ukhode-za-kozhei",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 21:36:00 +0300",
+      "summary": "<p>Зимой уход за кожей должен быть индивидуальным и не предполагает использования большого количества косметических средств. О распространенных ошибках в холодное время года в беседе с <a href=\"https://radio1.ru/articles",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "医生点名冬季护肤主要误区"
+    },
+    {
+      "title": "Очистные сооружения в Форосе готовы на 74%",
+      "link": "https://iz.ru/2222121/2026-12-18/ochistnye-sooruzheniia-v-forose-gotovy-na-74",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 21:28:44 +0300",
+      "summary": "<p>В Форосе продолжается реконструкция канализационных очистных сооружений. Мощность объекта составит 5 тыс. куб. м в сутки, сообщает пресс-служба минстроя <a href=\"https://iz.ru/tag/krym\" target=\"_blank\">Крыма</a>.</p><",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "福罗斯的治疗设施已就绪 74%"
+    },
+    {
+      "title": "Россия выступила с предложением Сербии после взрывов на военном заводе",
+      "link": "https://lenta.ru/news/2026/12/18/rossiya-vystupila-s-predlozheniem-serbii-posle-vzryvov-na-voennom-zavode/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 20:50:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "军工厂爆炸后俄罗斯向塞尔维亚提出建议"
+    },
+    {
+      "title": "Военный эксперт объяснил причины резкого ужесточения мобилизации на Украине",
+      "link": "https://iz.ru/2222025/voennyi-ekspert-obiasnil-prichiny-rezkogo-uzhestocheniia-mobilizatcii-na-ukraine",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 20:40:00 +0300",
+      "summary": "<p>Украинские власти резко ужесточили мобилизацию на фоне подготовки к летней военной кампании и острой нехватки личного состава Вооруженных сил <a href=\"https://iz.ru/tag/ukraina\">Украины</a> (ВСУ). Об этом в беседе с <",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "军事专家解释乌克兰动员急剧收紧的原因"
+    },
+    {
+      "title": "Число жертв взрыва на оборонном заводе под Белградом выросло до 16",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/18/1422201-chislo-zhertv-vzriva",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 18 Dec 2026 20:35:57 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "贝尔格莱德附近国防工厂爆炸造成的死亡人数上升至 16 人"
+    },
+    {
+      "title": "Решают за всё: Путин указал на проблемы с производительностью труда и дефицитом кадров",
+      "link": "https://iz.ru/2222075/alena-nefedova/putin-ukazal-na-problemy-s-proizvoditelnostyu-truda-i-deficitom-kadrov",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 20:33:49 +0300",
+      "summary": "Президент провел ежегодное заседание Совета по стратегическому развитию и нацпроектам",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "他们决定一切：普京指出劳动生产率和人员短缺问题"
+    },
+    {
+      "title": "Нарколог раскрыл влияние алкоголя на всасываемость витаминов",
+      "link": "https://iz.ru/2222045/2026-12-18/narkolog-raskryl-vliianie-alkogolia-na-vsasyvaemost-vitaminov",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 19:31:00 +0300",
+      "summary": "<p>Употребление алкоголя не только негативно сказывается на работе головного мозга, сердца, сосудов и печени, но и препятствует усвоению витаминов. Об этом предупредил главный внештатный психиатр-нарколог минздрава Моско",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "麻醉学家揭示酒精对维生素吸收的影响"
+    },
+    {
+      "title": "Pravda сообщила о росте импорта украинской нефти в Словакию на 77%",
+      "link": "https://iz.ru/2222076/2026-12-18/pravda-soobshchila-o-roste-importa-ukrainskoi-nefti-v-slovakiiu-na-77",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 19:26:54 +0300",
+      "summary": "<p>Словакия с января по ноябрь увеличила импорт украинской нефти на 77% по сравнению со всем предыдущим годом. Об этом 18 декабря сообщила газета <a href=\"https://www.pravda.sk/spravy/ekonomika/clanok/2100333-nasli-sme-n",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "《真理报》报道称，乌克兰对斯洛伐克的石油进口量增加了 77%"
+    },
+    {
+      "title": "Популярный чай оказался полезен в борьбе с болезнью Альцгеймера",
+      "link": "https://lenta.ru/news/2026/12/18/populyarnyy-chay-okazalsya-polezen-v-borbe-s-boleznyu-altsgeymera/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 19:02:47 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "现代汽车希望在俄罗斯注册三个捷尼赛思商标"
+      "titleZh": "流行的茶被证明有助于对抗阿尔茨海默病"
     },
     {
-      "title": "Аукцион по продаже гостиницы «Интурист» в Пскове признали несостоявшимся",
-      "link": "https://iz.ru/2221964/2026-12-18/auktcion-po-prodazhe-gostinitcy-inturist-v-pskove-priznali-nesostoiavshimsia",
-      "source": "Izvestia",
-      "pubDate": "Fri, 18 Dec 2026 17:38:12 +0300",
-      "summary": "<p>В Пскове признали несостоявшимся аукцион по продаже недостроенной гостиницы «Интурист» в историческом центре города. Об этом сообщает <a href=\"https://pln-pskov.ru/npsk/608797.html\" target=\"_blank\">Псковская лента нов",
+      "title": "Зеленский выступил с предложением к Трампу по новогоднему перемирию",
+      "link": "https://lenta.ru/news/2026/12/18/zelenskiy-vystupil-s-predlozheniem-k-trampu-po-novogodnemu-peremiriyu/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 18:55:00 +0300",
+      "summary": "",
       "tags": [
-        "需求↑"
+        "供给↓"
       ],
-      "titleZh": "普斯科夫“因图里斯特”酒店的拍卖被宣布流拍。"
+      "titleZh": "泽伦斯基向特朗普提出新年休战建议"
     },
     {
       "title": "Минсельхоз может продлить нулевые пошлины на экспорт зерна",
@@ -82,18 +192,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "农业部可能会将粮食出口零关税的政策延长"
-    },
-    {
-      "title": "Путин предложил сократить расчетный период по доходам семьи",
-      "link": "https://iz.ru/2221874/video/putin-predlozhil-sokratit-raschetnyi-period-po-dokhodam-semi",
-      "source": "Izvestia",
-      "pubDate": "Fri, 18 Dec 2026 16:35:38 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "普京提议缩短家庭收入计算期"
+      "titleZh": "农业部或将延长粮食出口零关税"
     },
     {
       "title": "Врач предупредил об опасности набравшего популярность зимнего тренда со снегом",
@@ -104,7 +203,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "医生警告称，一种与雪有关的冬季潮流正日益流行，但存在危险。"
+      "titleZh": "医生警告冬季日益流行的降雪趋势的危险"
     },
     {
       "title": "Набиуллина исключила снижение ключевой ставки в феврале",
@@ -137,7 +236,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "普京下令评估俄罗斯的进口情况"
+      "titleZh": "普京指示评估俄罗斯进口产品"
     },
     {
       "title": "Автоконцерн Stellantis объявил отзыв популярных машин из-за двух неисправностей",
@@ -184,72 +283,6 @@
       "titleZh": "印度10月份石油进口量增加13%"
     },
     {
-      "title": "В новых домах Москвы обрушились продажи апартаментов",
-      "link": "https://lenta.ru/news/2026/12/18/v-novyh-domah-moskvy-obrushilis-prodazhi-apartamentov/",
-      "source": "Lenta",
-      "pubDate": "Fri, 18 Dec 2026 14:28:01 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "莫斯科新楼公寓销量大幅下滑"
-    },
-    {
-      "title": "Россиян предупредили о мошеннической схеме с популярной новогодней игрой",
-      "link": "https://lenta.ru/news/2026/12/18/rossiyan-predupredili-o-moshennicheskoy-sheme-s-populyarnoy-novogodney-igroy/",
-      "source": "Lenta",
-      "pubDate": "Fri, 18 Dec 2026 14:10:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯人收到有关流行新年游戏的欺诈计划的警告"
-    },
-    {
-      "title": "Microsoft отказалась хоронить популярную программу",
-      "link": "https://lenta.ru/news/2026/12/18/outlook/",
-      "source": "Lenta",
-      "pubDate": "Fri, 18 Dec 2026 14:03:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "微软拒绝埋葬这个流行的程序"
-    },
-    {
-      "title": "В Кремле ответили на вопрос о переданных Украине мирных предложениях США",
-      "link": "https://lenta.ru/news/2026/12/18/v-kremle-otvetili-na-vopros-o-peredannyh-ukraine-mirnyh-predlozheniyah-ssha/",
-      "source": "Lenta",
-      "pubDate": "Fri, 18 Dec 2026 13:51:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "克里姆林宫回应了有关美国向乌克兰提出的和平建议的问题。"
-    },
-    {
-      "title": "Картонные примерочные в магазине Befree в Санкт-Петербурге разозлили покупателей",
-      "link": "https://lenta.ru/news/2026/12/18/kartonnye-primerochnye-v-magazine-beefree-v-sankt-peterburge-razozlili-pokupateley/",
-      "source": "Lenta",
-      "pubDate": "Fri, 18 Dec 2026 13:44:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "圣彼得堡 Befree 商店的纸板试衣间激怒了顾客"
-    },
-    {
-      "title": "Mitsubishi досрочно выполнила план продаж нового поколения популярного внедорожника",
-      "link": "https://lenta.ru/news/2026/12/18/mitsubishi-dosrochno-vypolnila-plan-prodazh-novogo-pokoleniya-populyarnogo-vnedorozhnika/",
-      "source": "Lenta",
-      "pubDate": "Fri, 18 Dec 2026 13:35:52 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "三菱提前完成新一代大众SUV的销售计划"
-    },
-    {
       "title": "Глава ВТБ ожидает крайне медленного снижения ключевой ставки",
       "link": "https://www.vedomosti.ru/economics/news/2026/12/18/1421997-snizheniya-klyuchevoi-stavki",
       "source": "Vedomosti",
@@ -280,7 +313,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "欧洲刷新了日均液化天然气进口量的历史纪录"
+      "titleZh": "欧洲刷新每日液化天然气进口历史记录"
     },
     {
       "title": "Индекс Мосбиржи начал торги снижением в ожидании решения ЦБ по ставке",
@@ -313,7 +346,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "以色列开始向国防公司发放更多向基辅供应武器的许可证"
+      "titleZh": "以色列开始向国防公司发放更多向基辅供应物资的许可证"
     },
     {
       "title": "ЕС снял ограничения по выпуску банковских карт для россиян без ВНЖ",
@@ -335,7 +368,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "别洛乌索夫：2026年俄罗斯武器出口额将增加20亿美元"
+      "titleZh": "别洛乌索夫：2026年俄罗斯武器出口增加20亿美元"
     },
     {
       "title": "Песков: перемирие между Россией и Украиной будет распространяться на Черное море",
@@ -346,7 +379,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "佩斯科夫：俄罗斯与乌克兰之间的停火将扩展至黑海"
+      "titleZh": "佩斯科夫：俄乌停战将延伸至黑海"
     }
   ]
 }
