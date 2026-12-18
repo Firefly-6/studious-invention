@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-18T02:16:18.157Z",
-  "count": 23,
+  "updated": "2026-12-18T08:19:33.380Z",
+  "count": 29,
   "items": [
+    {
+      "title": "Объем выданных в России потребкредитов снизился третий месяц подряд",
+      "link": "https://iz.ru/2221574/obem-vydannykh-v-rossii-potrebkreditov-snizilsia-do-3541-mlrd-rublei-izi",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 08:47:56 +0300",
+      "summary": "<p>В России объем выданных потребительских кредитов в ноябре 2026 года составил 354,1 млрд рублей, уменьшившись на 0,2% относительно октября. Об этом 18 декабря сообщили <a href=\"https://ria.ru/\" target=\"_blank\">«РИА Нов",
+      "tags": [
+        "需求↑",
+        "供给↓",
+        "汇率"
+      ],
+      "titleZh": "俄罗斯消费贷款发放量连续第三个月下降"
+    },
     {
       "title": "ВСУ предрекли дефицит снарядов из-за взрыва на заводе в Сербии",
       "link": "https://lenta.ru/news/2026/12/18/vsu-predrekli-defitsit-snaryadov-iz-za-vzryva-na-zavode-v-serbii/",
@@ -12,7 +25,7 @@
         "需求↑",
         "供给↓"
       ],
-      "titleZh": "乌克兰武装部队预测，由于塞尔维亚一家工厂发生爆炸，将出现弹药短缺。"
+      "titleZh": "乌克兰武装部队预计，由于塞尔维亚一家工厂发生爆炸，导致炮弹短缺"
     },
     {
       "title": "Белоусов: поставки дефицитных средств поражения и боеприпасов выросли в 2,5 раза",
@@ -24,7 +37,7 @@
         "需求↑",
         "供给↓"
       ],
-      "titleZh": "别洛乌索夫：稀缺武器和弹药的供应量增加了2.5倍"
+      "titleZh": "别洛乌索夫：稀缺武器弹药供应增加2.5倍"
     },
     {
       "title": "Цены на нефть растут после сообщения о сокращении запасов в США",
@@ -36,51 +49,161 @@
         "供给↓",
         "价格"
       ],
-      "titleZh": "美国原油库存下降的消息公布后，油价上涨。"
+      "titleZh": "有报道称美国库存下降，油价上涨"
     },
     {
-      "title": "В США раскрыли схему по продаже допуска к гостайне",
-      "link": "https://ria.ru/20261218/ssha-2139333383.html",
-      "source": "RIA",
-      "pubDate": "Fri, 18 Dec 2026 04:46:32 +0300",
+      "title": "Названы самые популярные у россиян машины с пробегом",
+      "link": "https://lenta.ru/news/2026/12/18/nazvany-samye-populyarnye-u-rossiyan-mashiny-s-probegom/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 11:07:00 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "美国揭露了一起出售国家机密权限的阴谋。"
+      "titleZh": "俄罗斯人最受欢迎的二手车被评为"
     },
     {
-      "title": "Умер актер из сериалов «Санта-Барбара» и «Беверли-Хиллз» Майкл Даррелл",
-      "link": "https://iz.ru/2221523/umer-akter-iz-serialov-santa-barbara-i-beverli-khillz-maikl-darrell-izi",
-      "source": "Izvestia",
-      "pubDate": "Fri, 18 Dec 2026 04:36:03 +0300",
-      "summary": "<p>Американский актер Майкл Даррелл, получивший известность благодаря ролям в популярных телесериалах «Беверли-Хиллз, 90210» и «Мэтлок», скончался в возрасте 87 лет. Об этом 17 декабря сообщил таблоид <a href=\"https://ww",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "曾出演《圣芭芭拉》和《飞跃比弗利》的演员迈克尔·达雷尔去世。"
-    },
-    {
-      "title": "Ученые связали употребление орехов с меньшим риском диабета второго типа",
-      "link": "https://iz.ru/2220509/uchenye-sviazali-upotreblenie-orekhov-s-menshim-riskom-diabeta-vtorogo-tipa-izi",
-      "source": "Izvestia",
-      "pubDate": "Fri, 18 Dec 2026 04:00:00 +0300",
-      "summary": "<p dir=\"ltr\">Регулярное употребление древесных орехов, в том числе грецких, связано с особенностями микробиома кишечника, меньшим набором веса и более низким риском развития диабета второго типа. Исследователи выявили во",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "科学家将食用坚果与患2型糖尿病的风险降低联系起来。"
-    },
-    {
-      "title": "В Финляндии заявили о превращении ЕС в «союз войны»",
-      "link": "https://iz.ru/2221474/finskii-politik-mema-zaiavil-o-prevrashchenii-es-v-soiuz-voiny-izi",
-      "source": "Izvestia",
-      "pubDate": "Fri, 18 Dec 2026 02:15:00 +0300",
-      "summary": "<p>Евросоюз (ЕC) продолжает превращаться в «союз войны», запуская программы совместного производства вооружений для использования против России. Об этом 17 декабря заявил член финской национально-консервативной партии «А",
+      "title": "Взрыв на заводе в Сербии повредил внутренние органы россиянки",
+      "link": "https://lenta.ru/news/2026/12/18/vzryv-na-zavode-v-serbii-povredil-vnutrennie-organy-rossiyanki/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 11:04:00 +0300",
+      "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "芬兰称欧盟已蜕变为“战争联盟”"
+      "titleZh": "塞尔维亚一家工厂发生爆炸，一名俄罗斯妇女内脏受损"
+    },
+    {
+      "title": "Продажи холодца в России взлетели",
+      "link": "https://lenta.ru/news/2026/12/18/prodazhi-holodtsa-v-rossii-vzleteli/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 10:46:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯肉冻销量猛增"
+    },
+    {
+      "title": "Европа обновила исторический рекорд суточного импорта СПГ",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/18/1421915-evropa-obnovila",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 18 Dec 2026 10:03:54 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "欧洲刷新每日液化天然气进口历史记录"
+    },
+    {
+      "title": "ОАК передала Минобороны России истребители Су-30СМ2",
+      "link": "https://iz.ru/2221578/oak-peredala-minoborony-rossii-istrebiteli-su-30sm2-izi",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 09:45:47 +0300",
+      "summary": "<p>Объединенная авиастроительная корпорация (ОАК) «Ростеха» изготовила и передала Минобороны России партию многофункциональных истребителей Су-30СМ2 в рамках гособоронзаказа. Об этом 18 декабря сообщили в пресс-службе го",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "UAC向俄罗斯国防部转让Su-30SM2战斗机"
+    },
+    {
+      "title": "Индекс Мосбиржи начал торги снижением в ожидании решения ЦБ по ставке",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/18/1421901-indeks-mosbirzhi",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 18 Dec 2026 09:40:34 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "由于对央行利率决定的预期，莫斯科交易所指数开始下跌"
+    },
+    {
+      "title": "Популярная у россиян платежная система вновь приостановила переводы в Грузию",
+      "link": "https://lenta.ru/news/2026/12/18/populyarnaya-u-rossiyan-platezhnaya-sistema-vnov-priostanovila-perevody-v-gruziyu/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 09:16:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯人流行的支付系统再次暂停向格鲁吉亚转账"
+    },
+    {
+      "title": "Мальдивы, Шри-Ланка и Вьетнам лидируют по росту спроса у туристов",
+      "link": "https://www.vedomosti.ru/society/news/2026/12/18/1421738-maldivi-shri-lanka-i-vetnam",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 18 Dec 2026 09:00:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "马尔代夫、斯里兰卡和越南引领旅游需求增长"
+    },
+    {
+      "title": "В Крыму назвали победу России в СВО условием снижения напряженности с Западом",
+      "link": "https://iz.ru/2221569/v-krymu-nazvali-pobedu-rossii-v-svo-usloviem-snizheniia-napriazhennosti-s-zapadom-izi",
+      "source": "Izvestia",
+      "pubDate": "Fri, 18 Dec 2026 08:39:21 +0300",
+      "summary": "<p>Победа России в спецоперации на <a href=\"https://iz.ru/tag/ukraina\" target=\"_blank\">Украине</a> позволит остановить рост напряженности в отношениях с Европой. Такое мнение 18 декабря высказал заместитель председателя ",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "在克里米亚，俄罗斯在北部军区的胜利被称为缓解与西方紧张关系的条件"
+    },
+    {
+      "title": "Продажи подержанных легковых автомобилей в России упали",
+      "link": "https://lenta.ru/news/2026/12/18/prodazhi-poderzhannyh-legkovyh-avtomobiley-v-rossii-upali/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 08:26:07 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯二手车销量下降"
+    },
+    {
+      "title": "Южноамериканская страна резко нарастила экспорт вина в Россию",
+      "link": "https://lenta.ru/news/2026/12/18/yuzhnoamerikanskaya-strana-rezko-narastila-eksport-vina-v-rossiyu/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 07:47:26 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "南美国家大幅增加对俄罗斯的葡萄酒出口"
+    },
+    {
+      "title": "Названа распространенная ошибка при уборке кухонной техники",
+      "link": "https://lenta.ru/news/2026/12/18/clean-mistake/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 07:47:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "列出了清洁厨房用具时的常见错误"
+    },
+    {
+      "title": "Названа доля желающих установить самозапрет на покупки на маркетплейсах россиян",
+      "link": "https://lenta.ru/news/2026/12/18/nazvana-dolya-zhelayuschih-ustanovit-samozapret-na-pokupki-na-marketpleysah-rossiyan/",
+      "source": "Lenta",
+      "pubDate": "Fri, 18 Dec 2026 07:44:34 +0300",
+      "summary": "",
+      "tags": [
+        "平台"
+      ],
+      "titleZh": "希望建立自我禁止在市场上购物的俄罗斯人比例已被命名"
+    },
+    {
+      "title": "Израиль стал выдавать оборонным компаниям больше лицензий на поставки Киеву",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/18/1421881-bolshe-litsenzii",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 18 Dec 2026 07:01:25 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "以色列开始向国防公司发放更多向基辅供应物资的许可证"
     },
     {
       "title": "Раскрыты ошибки при использовании популярной смазки",
@@ -91,18 +214,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "在使用热门润滑剂时发现的错误"
-    },
-    {
-      "title": "На Украине рассказали о полученных от США мирных предложениях",
-      "link": "https://lenta.ru/news/2026/12/17/na-ukraine-rasskazali-o-poluchennyh-ot-ssha-mirnyh-predlozheniyah/",
-      "source": "Lenta",
-      "pubDate": "Thu, 17 Dec 2026 21:33:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "乌克兰透露了从美国收到的和平提议"
+      "titleZh": "使用流行润滑剂时的错误已被揭露"
     },
     {
       "title": "ЕС снял ограничения по выпуску банковских карт для россиян без ВНЖ",
@@ -113,7 +225,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "欧盟取消了对没有永久居留权的俄罗斯人发放银行卡的限制。"
+      "titleZh": "欧盟取消对无居留证俄罗斯人发行银行卡的限制"
     },
     {
       "title": "Белоусов: объем экспорта российского оружия в 2026 году вырос на $2 млрд",
@@ -124,7 +236,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "别洛乌索夫：2026年俄罗斯武器出口额将增加20亿美元"
+      "titleZh": "别洛乌索夫：2026年俄罗斯武器出口增加20亿美元"
     },
     {
       "title": "Песков: перемирие между Россией и Украиной будет распространяться на Черное море",
@@ -135,7 +247,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "佩斯科夫：俄罗斯与乌克兰之间的停火将扩展至黑海"
+      "titleZh": "佩斯科夫：俄乌停战将延伸至黑海"
     },
     {
       "title": "Российский экспорт рыбы в Норвегию за 11 месяцев снизился на 9%",
@@ -146,7 +258,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "11个月内，俄罗斯对挪威的鱼类出口量下降了9%"
+      "titleZh": "俄罗斯对挪威的鱼类出口在 11 个月内下降了 9%"
     },
     {
       "title": "Кремль: временное перемирие не распространяется на Черное море",
@@ -157,7 +269,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "克里姆林宫：临时停火不适用于黑海"
+      "titleZh": "克里姆林宫：临时休战不适用于黑海"
     },
     {
       "title": "Товарооборот на рынке безалкогольных напитков вырос за год на 18%",
@@ -168,7 +280,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "无酒精饮料市场的商品交易额一年内增长了18%。"
+      "titleZh": "软饮料市场贸易额同比增长18%"
     },
     {
       "title": "Евросовет призвал сократить выдачу виз гражданам РФ",
@@ -179,7 +291,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "欧盟理事会呼吁减少向俄罗斯公民发放签证的数量"
+      "titleZh": "欧洲理事会呼吁减少向俄罗斯公民发放签证"
     },
     {
       "title": "Российский рынок металлоконструкций в 2026 году может сократиться на 6%",
@@ -190,7 +302,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "2026年俄罗斯钢结构市场可能萎缩6%"
+      "titleZh": "2026年俄罗斯金属结构市场可能萎缩6%"
     },
     {
       "title": "В работе Ozon произошел сбой",
@@ -201,7 +313,7 @@
       "tags": [
         "OZON"
       ],
-      "titleZh": "Ozon 出现故障。"
+      "titleZh": "奥宗有问题"
     },
     {
       "title": "Взрыв произошел на нефтехимическом заводе в Техасе",
@@ -213,50 +325,6 @@
         "供给↓"
       ],
       "titleZh": "德克萨斯州一家石化厂发生爆炸"
-    },
-    {
-      "title": "За неделю с 8 по 14 декабря потребительская инфляция составила 0,25%",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/16/1421430-potrebitelskaya-inflyatsiya",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 16 Dec 2026 19:00:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "在12月8日至14日的一周内，消费通胀率为0.25%。"
-    },
-    {
-      "title": "Общая выручка от продажи чипов по итогам года достигнет $1,9 трлн",
-      "link": "https://www.vedomosti.ru/technology/news/2026/12/16/1421405-viruchka-ot-chipov",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 16 Dec 2026 17:20:44 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "芯片销售总收入将在年底达到1.9万亿美元"
-    },
-    {
-      "title": "Аптечные расходы россиян растут быстрее потребительской корзины",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/16/1421316-aptechnie-rashodi",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 16 Dec 2026 16:25:58 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯人的药品支出增长速度快于消费篮子"
-    },
-    {
-      "title": "Путин продлил срок оценки и продажи доли иностранцев в «Сахалине-1»",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/16/1421351-doli-inostrantsev",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 16 Dec 2026 15:29:27 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "普京延长了对外国人持有的“萨哈林-1”项目股份的评估和出售期限。"
     }
   ]
 }
