@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-22T17:42:06.638Z",
-  "count": 34,
+  "updated": "2026-12-22T22:28:15.000Z",
+  "count": 35,
   "items": [
+    {
+      "title": "С лета срок доставки запчастей автотранспортом вырос с 20 до 30 дней",
+      "link": "https://iz.ru/2224285/2026-12-23/s-leta-srok-dostavki-zapchastei-avtotransportom-vyros-s-20-do-30-dnei",
+      "source": "Izvestia",
+      "pubDate": "Wed, 23 Dec 2026 01:05:00 +0300",
+      "summary": "<p>С лета срок доставки деталей автомобильным транспортом вырос с 20 до 30 дней, рассказал глава Всероссийского союза страховщиков (ВСС) Евгений Уфимцев в эксклюзивном интервью «Известиям». Поставки по железной дороге та",
+      "tags": [
+        "供给↓",
+        "物流"
+      ],
+      "titleZh": "自夏季以来，备件公路交付时间从 20 天增加到 30 天"
+    },
+    {
+      "title": "Без права руля: чем рискуют покупатели залоговых авто",
+      "link": "https://iz.ru/2223998/iana-shturma/chem-riskuyut-pokupateli-zalogovyh-avto",
+      "source": "Izvestia",
+      "pubDate": "Wed, 23 Dec 2026 00:01:00 +0300",
+      "summary": "Число транспортных средств с обременением выросло на 15% за год",
+      "tags": [
+        "需求↑",
+        "物流"
+      ],
+      "titleZh": "没有驾驶执照：抵押汽车购买者面临哪些风险？"
+    },
     {
       "title": "Официальный курс доллара снизился до 82 рублей",
       "link": "https://www.vedomosti.ru/finance/news/2026/12/22/1423024-kurs-snizilsya",
@@ -13,30 +37,6 @@
         "汇率"
       ],
       "titleZh": "官方美元汇率跌至82卢布"
-    },
-    {
-      "title": "В Россию по параллельному импорту привезли новинку китайского рынка",
-      "link": "https://lenta.ru/news/2026/12/22/v-rossiyu-po-parallelnomu-importu-privezli-novinku-kitayskogo-rynka/",
-      "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 15:19:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓",
-        "中俄贸易"
-      ],
-      "titleZh": "来自中国市场的新产品通过平行进口进入俄罗斯"
-    },
-    {
-      "title": "В России подешевел популярный деликатес",
-      "link": "https://lenta.ru/news/2026/12/22/v-rossii-podeshevel-populyarnyy-delikates/",
-      "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 14:24:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑",
-        "价格"
-      ],
-      "titleZh": "俄罗斯流行美食降价了"
     },
     {
       "title": "Продажи новых автомобилей в России могут сократиться на 10% в 2027 году",
@@ -51,27 +51,147 @@
       "titleZh": "2027年俄罗斯新车销量可能下降10%"
     },
     {
-      "title": "Экспортная выручка от поставки пива в Китай снизилась на 43%",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/21/1422569-kitai-sokratil-eksport",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 21 Dec 2026 13:35:29 +0300",
+      "title": "СМИ: россиянам запретили покупать недвижимость у важных объектов в Литве",
+      "link": "https://ria.ru/20261223/litva-2140522645.html",
+      "source": "RIA",
+      "pubDate": "Wed, 23 Dec 2026 01:21:17 +0300",
       "summary": "",
       "tags": [
-        "供给↓",
-        "中俄贸易"
+        "需求↑"
       ],
-      "titleZh": "对华啤酒出口收入下降43%"
+      "titleZh": "媒体：俄罗斯人被禁止购买立陶宛重要物品的房地产"
     },
     {
-      "title": "Пластический хирург предупредила о последствиях похудения после маммопластики",
-      "link": "https://iz.ru/2224185/plasticheskii-khirurg-predupredila-o-posledstviiakh-pokhudeniia-posle-mammoplastiki",
+      "title": "В посольстве РФ рассказали о новом гуманитарном грузе для Кубы",
+      "link": "https://iz.ru/2224286/2026-12-23/v-posolstve-rf-rasskazali-o-novom-gumanitarnom-gruze-dlia-kuby",
       "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 19:55:00 +0300",
-      "summary": "<p>Значительное снижение веса после маммопластики может привести к изменению формы груди и необходимости повторной операции. Об этом в беседе с агентством <a href=\"https://runews24.ru/health/22/12/2026/krasivaya-grud-spu",
+      "pubDate": "Wed, 23 Dec 2026 01:10:00 +0300",
+      "summary": "<p>Россия готовит поставку партии медикаментов для Кубы, заявили «Известиям» в посольстве РФ в республике.</p>",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "一位整形外科医生警告乳房整形术后减肥的后果"
+      "titleZh": "俄罗斯大使馆谈到了为古巴提供的新人道主义货物"
+    },
+    {
+      "title": "В администрации Санкт-Петербурга рассказали про поставки гумпомощи на Кубу",
+      "link": "https://iz.ru/2224276/2026-12-23/v-administratcii-sankt-peterburga-rasskazali-pro-postavki-gumpomoshchi-na-kubu",
+      "source": "Izvestia",
+      "pubDate": "Wed, 23 Dec 2026 00:50:00 +0300",
+      "summary": "<p>Власти Санкт-Петербурга намерены поддерживать Кубу в 2027 году, заявили «Известиям» в администрации губернатора города.</p>",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "圣彼得堡政府谈到向古巴提供人道主义援助"
+    },
+    {
+      "title": "В популярных у туристов городах России может не хватить гостиничных номеров на Новый год",
+      "link": "https://iz.ru/2224272/2026-12-23/v-populiarnykh-u-turistov-gorodakh-rossii-mozhet-ne-khvatit-gostinichnykh-nomerov-na-novyi-god",
+      "source": "Izvestia",
+      "pubDate": "Wed, 23 Dec 2026 00:40:00 +0300",
+      "summary": "<p>На один номер в гостиницах категории три звезды и выше в семи популярных туристических городах России в предстоящие новогодние каникулы будет приходиться в среднем около 10 туристов, если турпоток сохранится на уровне",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "受游客欢迎的俄罗斯城市新年酒店房间可能不足"
+    },
+    {
+      "title": "Стоп, снято: новогодний спрос привел к нехватке мест в отелях от трех звезд",
+      "link": "https://iz.ru/2223992/denis-kuznetcov/novogodnij-spros-privel-k-nekhvatke-mest-v-otelyah-ot-trekh-zvezd",
+      "source": "Izvestia",
+      "pubDate": "Wed, 23 Dec 2026 00:01:00 +0300",
+      "summary": "Почему гостиницы в популярных туристических городах не справляются с наплывом гостей в праздники",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "住手，取消了：新年需求导致三星级酒店客房紧缺"
+    },
+    {
+      "title": "Остров заботы: Россия готовит поставку на Кубу лекарств и оборудования",
+      "link": "https://iz.ru/2223888/vladislav-petrov/rossiya-gotovit-postavku-na-kubu-lekarstv-i-oborudovaniya",
+      "source": "Izvestia",
+      "pubDate": "Wed, 23 Dec 2026 00:01:00 +0300",
+      "summary": "Что указывает на возможность американского вторжения в республику",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "关注之岛：俄罗斯正准备向古巴供应药品和设备"
+    },
+    {
+      "title": "Популярные препараты для похудения связали с риском незапланированной беременности",
+      "link": "https://lenta.ru/news/2026/12/22/populyarnye-preparaty-dlya-pohudeniya-svyazali-s-riskom-nezaplanirovannoy-beremennosti/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 23:24:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "流行的减肥药与意外怀孕的风险有关"
+    },
+    {
+      "title": "В России выразили готовность к диалогу с Арменией по поставкам сельхозпродукции",
+      "link": "https://lenta.ru/news/2026/12/23/v-rossii-vyrazili-gotovnost-k-dialogu-s-armeniey-po-postavkam-selhozproduktsii/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 23:10:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯表示愿意与亚美尼亚就农产品供应进行对话"
+    },
+    {
+      "title": "Популярный российский комик сильно заболел",
+      "link": "https://lenta.ru/news/2026/12/22/populyarnyy-rossiyskiy-komik-silno-zabolel/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 22:17:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "一位受欢迎的俄罗斯喜剧演员病重"
+    },
+    {
+      "title": "Власти Литвы запретили россиянам и белорусам покупать жилье у военных объектов",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/22/1423073-vlasti-zapretili",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 22 Dec 2026 21:50:59 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "立陶宛当局禁止俄罗斯人和白俄罗斯人从军事设施购买住房"
+    },
+    {
+      "title": "Выражение лица популярной блогерши стало мемом после съемок у Собчак",
+      "link": "https://lenta.ru/news/2026/12/22/vyrazhenie-litsa-populyarnoy-blogershi-stalo-memom-posle-s-emok-u-sobchak/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 21:15:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "与索布恰克一起拍摄后，一位受欢迎的博主脸上的表情成为了模因"
+    },
+    {
+      "title": "Швейцария предоставит Украине гарантию на $58 млн для закупки газа",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/22/1423070-shveitsariya-predostavit-garantiyu",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 22 Dec 2026 21:02:26 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "瑞士将为乌克兰提供5800万美元的天然气采购担保"
+    },
+    {
+      "title": "Женщине сожгли интимное место на популярной процедуре",
+      "link": "https://lenta.ru/news/2026/12/22/zhenschine-sozhgli-intimnoe-mesto-na-populyarnoy-protsedure/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 20:52:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "一名妇女的私处在一次流行的手术中被烧伤"
     },
     {
       "title": "Девушка сравнила платье с AliExpress с дорогим российским брендом и удивила зрителей",
@@ -83,17 +203,6 @@
         "平台"
       ],
       "titleZh": "女孩将全球速卖通的一件衣服与昂贵的俄罗斯品牌进行比较，令观众大吃一惊"
-    },
-    {
-      "title": "Лукашенко заявил о растущей востребованности России и Белоруссии в мире",
-      "link": "https://iz.ru/2224118/lukashenko-zaiavil-o-rastushchei-vostrebovannosti-rossii-i-belorussii-v-mire",
-      "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 18:25:29 +0300",
-      "summary": "<p>Россия и Белоруссия сегодня как никогда востребованы среди развивающихся государств, заинтересованных в сотрудничестве с ними. Об этом 22 декабря заявил президент Белоруссии Александр Лукашенко в беседе с обозревателе",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "卢卡申科宣布世界对俄罗斯和白俄罗斯的需求不断增长"
     },
     {
       "title": "Мирзиёев предложил объединить логистические центры и маркетплейсы ЕАЭС",
@@ -160,72 +269,6 @@
         "需求↑"
       ],
       "titleZh": "俄罗斯赴澳大利亚旅游签证需求增长排名第一"
-    },
-    {
-      "title": "Женщине сократили зарплату из-за роскошной машины",
-      "link": "https://lenta.ru/news/2026/12/22/zhenschine-sokratili-zarplatu-iz-za-roskoshnoy-mashiny/",
-      "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 15:31:29 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "女子因豪车减薪"
-    },
-    {
-      "title": "США решили обложить 100-процентными пошлинами еще один товар",
-      "link": "https://lenta.ru/news/2026/12/22/ssha-reshili-oblozhit-100-protsentnymi-poshlinami-esche-odin-tovar/",
-      "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 15:29:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "美国决定对另一种产品加征100%关税"
-    },
-    {
-      "title": "Один из крупнейших производителей чипов увидел риски дефицита",
-      "link": "https://lenta.ru/news/2026/12/22/odin-iz-krupneyshih-proizvoditeley-chipov-uvidel-riski-defitsita/",
-      "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 15:12:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "最大的芯片制造商之一看到了短缺的风险"
-    },
-    {
-      "title": "Госдума разрешила российским заводам использовать боевое стрелковое оружие для защиты",
-      "link": "https://lenta.ru/news/2026/12/22/rossiyskim-zavodam-razreshili-ispolzovat-boevoe-strelkovoe-oruzhie-dlya-zaschity/",
-      "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 14:28:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "国家杜马允许俄罗斯工厂使用军用小型武器进行保护"
-    },
-    {
-      "title": "Глава Рособрнадзора поддержал идею об отмене итогового сочинения для выпускников",
-      "link": "https://lenta.ru/news/2026/12/22/glava-rosobrnadzora-podderzhal-ideyu-ob-otmene-itogovogo-sochineniya-dlya-vypusknikov/",
-      "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 14:11:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "Rosobrnadzor的负责人支持取消毕业生期末论文的想法"
-    },
-    {
-      "title": "Глава UFC рассказал о предложенных Федору Емельяненко 40 миллионах долларов за бой",
-      "link": "https://lenta.ru/news/2026/12/22/glava-ufc-rasskazal-o-predlozhennyh-fedoru-emelyanenko-40-millionah-dollarov-za-boy/",
-      "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 14:02:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "UFC 主席谈到了为费多尔·埃梅利安年科 (Fedor Emelianenko) 提供的 4000 万美元的比赛费用"
     },
     {
       "title": "Politico: разведка Европы не нашла признаков диверсии на заводе в Сербии",
@@ -347,39 +390,6 @@
         "供给↓"
       ],
       "titleZh": "塞尔维亚否认俄罗斯参与核电站爆炸的报道"
-    },
-    {
-      "title": "Песков: Россия не получала предложений Зеленского продлить перемирие",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/21/1422599-rossiya-ne-poluchala",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 21 Dec 2026 15:07:49 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "佩斯科夫：俄罗斯尚未收到泽连斯基任何延长停战的建议"
-    },
-    {
-      "title": "Россия и Иран обсуждают с Азербайджаном поставки газа через республику",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/21/1422594-rossiya-iran-gaza",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 21 Dec 2026 14:46:25 +0300",
-      "summary": "Компании из РФ давно инвестируют и в нефтяную отрасль исламской республики, рассказал иранский посол «Ведомостям»",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯和伊朗正在与阿塞拜疆讨论通过该共和国供应天然气的问题"
-    },
-    {
-      "title": "Товарооборот России и Ирана вырос на 10%",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/21/1422572-rossii-irana",
-      "source": "Vedomosti",
-      "pubDate": "Mon, 21 Dec 2026 13:51:02 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯与伊朗贸易额增长10%"
     }
   ]
 }
