@@ -1,54 +1,44 @@
 {
-  "updated": "2026-12-22T03:37:50.804Z",
-  "count": 38,
+  "updated": "2026-12-22T10:42:48.014Z",
+  "count": 37,
   "items": [
     {
-      "title": "Мошенники используют спрос россиян на доступ к Claude",
-      "link": "https://iz.ru/2223527/2026-12-22/moshenniki-ispolzuiut-spros-rossiian-na-dostup-k-claude",
+      "title": "«Ингосстрах» выплатил продавцам Ozon 13,7 млрд рублей за пострадавшие товары",
+      "link": "https://iz.ru/2223748/2026-12-22/ingosstrakh-vyplatil-prodavtcam-ozon-137-mlrd-rublei-za-postradavshie-tovary",
       "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 02:00:00 +0300",
-      "summary": "<p>В России растет число мошеннических предложений, связанных с доступом к нейросети Claude от Anthropic. Злоумышленники продают несуществующие подписки и готовые аккаунты, предлагают пройти платную верификацию или купит",
+      "pubDate": "Tue, 22 Dec 2026 12:43:36 +0300",
+      "summary": "<p>«Ингосстрах» перечислил продавцам Ozon 13,7 млрд рублей в качестве страхового возмещения за товары, пострадавшие на логистических объектах маркетплейса. Выплаты касаются восьми объектов — в Махачкале, Краснодаре, Орен",
       "tags": [
         "需求↑",
-        "供给↓"
+        "OZON",
+        "平台",
+        "汇率"
       ],
-      "titleZh": "诈骗分子利用俄罗斯人对访问 Claude 的需求"
+      "titleZh": "Ingosstrakh 向 Ozon 卖家支付了 137 亿卢布的损坏货物赔偿"
     },
     {
-      "title": "Выручка от поставки российского пива в Китай снизилась",
-      "link": "https://lenta.ru/news/2026/12/21/vyruchka-ot-postavki-rossiyskogo-piva-v-kitay-snizilas/",
-      "source": "Lenta",
-      "pubDate": "Mon, 21 Dec 2026 20:14:00 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓",
-        "中俄贸易"
-      ],
-      "titleZh": "俄罗斯啤酒对华出口收入下降"
-    },
-    {
-      "title": "Названы самые популярные у россиян мощные машины из альтернативного импорта",
-      "link": "https://lenta.ru/news/2026/12/21/nazvany-samye-populyarnye-u-rossiyan-moschnye-mashiny-iz-alternativnogo-importa/",
-      "source": "Lenta",
-      "pubDate": "Mon, 21 Dec 2026 19:28:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑",
-        "供给↓"
-      ],
-      "titleZh": "俄罗斯人最喜爱的来自替代进口渠道的动力强劲车型榜单出炉"
-    },
-    {
-      "title": "Один из самых популярных продуктов в мире рекордно подорожал",
-      "link": "https://lenta.ru/news/2026/12/21/odin-iz-samyh-populyarnyh-produktov-v-mire-rekordno-podorozhal/",
-      "source": "Lenta",
-      "pubDate": "Mon, 21 Dec 2026 17:35:00 +0300",
+      "title": "В пресс-центре МИЦ «Известия» обсуждают стоимость новогоднего стола и потребительские тренды",
+      "link": "https://iz.ru/2223772/video/v-press-tcentre-mitc-izvestiia-obsuzhdaiut-stoimost-novogodnego-stola-i-potrebitelskie-trendy",
+      "source": "Izvestia",
+      "pubDate": "Tue, 22 Dec 2026 12:36:24 +0300",
       "summary": "",
       "tags": [
         "需求↑",
         "价格"
       ],
-      "titleZh": "世界上最受欢迎的产品之一价格创下历史新高"
+      "titleZh": "《消息报》MIC新闻中心讨论新年餐桌费用和消费趋势"
+    },
+    {
+      "title": "Продажи новых автомобилей в России могут сократиться на 10% в 2027 году",
+      "link": "https://www.vedomosti.ru/auto/news/2026/12/22/1422826-prodazhi-novih-avtomobilei",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 22 Dec 2026 11:41:15 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑",
+        "供给↓"
+      ],
+      "titleZh": "2027年俄罗斯新车销量可能下降10%"
     },
     {
       "title": "Экспортная выручка от поставки пива в Китай снизилась на 43%",
@@ -60,7 +50,7 @@
         "供给↓",
         "中俄贸易"
       ],
-      "titleZh": "啤酒出口至中国的收入下降了43%"
+      "titleZh": "对华啤酒出口收入下降43%"
     },
     {
       "title": "«Глобус» и «Метро» ограничили наценки на ряд товаров по предложению ФАС",
@@ -72,174 +62,216 @@
         "需求↑",
         "供给↓"
       ],
-      "titleZh": "应联邦反垄断局的建议，“格洛布斯”和“麦德龙”对一系列商品的加价进行了限制。"
+      "titleZh": "根据 FAS 的建议，Globus 和 Metro 对一些商品进行了限制加价"
     },
     {
-      "title": "Россия вдвое увеличила импорт китайских грузовиков в ноябре",
-      "link": "https://www.vedomosti.ru/auto/news/2026/12/20/1422360-rossiya-vdvoe-uvelichila",
-      "source": "Vedomosti",
-      "pubDate": "Sun, 20 Dec 2026 14:34:26 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓",
-        "中俄贸易"
-      ],
-      "titleZh": "11月，俄罗斯将中国卡车的进口量增加了一倍。"
-    },
-    {
-      "title": "Россия заняла второе место среди крупнейших импортеров китайских автомобилей",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/20/1422337-rossiya-zanyala-vtoroe",
-      "source": "Vedomosti",
-      "pubDate": "Sun, 20 Dec 2026 10:12:46 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓",
-        "中俄贸易"
-      ],
-      "titleZh": "俄罗斯成为中国汽车第二大进口国"
-    },
-    {
-      "title": "Ученые предупредили о риске появления на Украине супербактерий",
-      "link": "https://iz.ru/2223597/2026-12-22/uchenye-predupredili-o-riske-poiavleniia-na-ukraine-superbakterii",
-      "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 06:25:20 +0300",
-      "summary": "<p>Тяжелые металлы, попадающие в окружающую среду в результате боевых действий, могут способствовать распространению на <a href=\"https://iz.ru/tag/ukraina\" target=\"_blank\">Украине</a> так называемых супербактерий. К тако",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "科学家警告称，乌克兰存在超级细菌出现的风险"
-    },
-    {
-      "title": "Блогерша описала популярный у россиян курорт Таиланда фразой «может сильно разочаровать»",
-      "link": "https://lenta.ru/news/2026/12/22/blogersha-opisala-populyarnyy-u-rossiyan-kurort-tailanda-frazoy-mozhet-silno-razocharovat/",
+      "title": "Раскрыто число жертв взрыва на военном заводе в Сербии",
+      "link": "https://lenta.ru/news/2026/12/22/raskryto-chislo-zhertv-vzryva-na-voennom-zavode-v-serbii/",
       "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 05:47:05 +0300",
+      "pubDate": "Tue, 22 Dec 2026 13:26:00 +0300",
       "summary": "",
       "tags": [
-        "需求↑"
+        "供给↓"
       ],
-      "titleZh": "博主用“可能会让人非常失望”来形容深受俄罗斯人喜爱的泰国度假胜地。"
+      "titleZh": "塞尔维亚军工厂爆炸遇难人数已公布"
     },
     {
-      "title": "Южнокорейская LG зарегистрировала в России пять товарных знаков",
-      "link": "https://iz.ru/2223592/2026-12-22/iuzhnokoreiskaia-lg-zaregistrirovala-v-rossii-piat-tovarnykh-znakov",
-      "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 05:43:10 +0300",
-      "summary": "<p>Южнокорейская компания LG, приостановившая деятельность в России, оформила регистрацию пяти товарных знаков в Роспатенте. Об этом сообщается в соответствующих материалах ведомства.</p>",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "韩国LG在俄罗斯注册了五个商标"
-    },
-    {
-      "title": "Эксперты отметили падение спроса и ставок аренды жилья в Москве в 2026 году",
-      "link": "https://realty.ria.ru/20261222/arenda-2139110869.html",
+      "title": "Россияне стали чаще покупать форель и креветки",
+      "link": "https://ria.ru/20261222/forel-2140342012.html",
       "source": "RIA",
-      "pubDate": "Tue, 22 Dec 2026 05:10:00 +0300",
+      "pubDate": "Tue, 22 Dec 2026 13:23:09 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "专家指出，2026年莫斯科的住房需求和租金水平将出现下降。"
+      "titleZh": "俄罗斯人开始更频繁地购买鳟鱼和虾"
     },
     {
-      "title": "Сербский политик осудил попытки обвинить РФ во взрыве завода в Бариче",
-      "link": "https://iz.ru/2223584/2026-12-22/serbskii-politik-osudil-popytki-obvinit-rf-vo-vzryve-zavoda-v-bariche",
-      "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 04:09:32 +0300",
-      "summary": "<p>Попытки связать Россию со взрывом на заводе в сербском Бариче абсолютно бездоказательны, а сторонники этой версии пытаются продвинуть антироссийские настроения в обществе. Об этом «Известиям» 22 декабря заявил лидер п",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "塞尔维亚政客谴责将巴里奇工厂爆炸归咎于俄罗斯的企图"
-    },
-    {
-      "title": "Чихуахуа стала самой популярной породой собак в России",
-      "link": "https://iz.ru/2223573/2026-12-22/chikhuakhua-stala-samoi-populiarnoi-porodoi-sobak-v-rossii",
-      "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 03:14:50 +0300",
-      "summary": "<p>В 2026 году чихуахуа возглавила рейтинг самых востребованных пород собак в России, впервые за последнее десятилетие сместив с первой позиции немецкого шпица, третье место занял вельш-корги пемброк. Об этом 22 декабря ",
+      "title": "Бизнес в России столкнулся с рекордно низким со времен пандемии спросом",
+      "link": "https://lenta.ru/news/2026/12/22/biznes-v-rossii-stolknulsya-s-rekordno-nizkim-so-vremen-pandemii-sprosom/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 13:11:00 +0300",
+      "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "吉娃娃成为俄罗斯最受欢迎的犬种"
-    },
-    {
-      "title": "Мошенники начали предлагать студентам повышенную стипендию к Новому году",
-      "link": "https://iz.ru/2223572/moshenniki-nachali-predlagat-studentam-vyplaty-k-novomu-godu-izi",
-      "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 02:52:34 +0300",
-      "summary": "<p>Злоумышленники рассылают студентам сообщения с предложениями оформить повышенную стипендию или получить разовую выплату к Новому году. Для этого они предлагают заполнить анкету на поддельном сайте, сообщил 22 декабря ",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "诈骗分子开始向学生提供新年加码奖学金。"
-    },
-    {
-      "title": "В Госдуме предложили создать единую карту пенсионера",
-      "link": "https://iz.ru/2223574/2026-12-22/v-gosdume-predlozhili-sozdat-edinuiu-kartu-pensionera",
-      "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 02:20:36 +0300",
-      "summary": "<p>В Госдуме предложили разработать единую социальную карту пенсионера, которая обеспечит доступ к льготам независимо от региона проживания. С таким предложением 22 декабря выступил лидер партии «Справедливая Россия» Сер",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "国家杜马提议制作统一的退休人员卡"
-    },
-    {
-      "title": "Эксперты оценили риск распространения MERS после выявления трех случаев в Китае",
-      "link": "https://iz.ru/2223525/2026-12-22/eksperty-otcenili-risk-rasprostraneniia-mers-posle-vyiavleniia-trekh-sluchaev-v-kitae",
-      "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 01:30:00 +0300",
-      "summary": "<p>Вирус ближневосточного респираторного синдрома (MERS) мог перейти от верблюдов к другим видам животных, что привело к заражению людей в китайском городе Урумчи, считают эксперты.</p>",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "专家评估了在中国发现三例病例后MERS传播的风险"
+      "titleZh": "自疫情大流行以来，俄罗斯企业面临创纪录的低需求"
     },
     {
       "title": "Бизнес столкнулся с самым слабым спросом со времен пандемии",
-      "link": "https://iz.ru/2223524/2026-12-22/biznes-stolknulsia-s-samym-slabym-sprosom-so-vremen-pandemii",
+      "link": "https://iz.ru/2223797/video/biznes-stolknulsia-s-samym-slabym-sprosom-so-vremen-pandemii",
       "source": "Izvestia",
-      "pubDate": "Tue, 22 Dec 2026 01:10:00 +0300",
-      "summary": "<p>Российский бизнес в 2026 году столкнулся с самым слабым спросом со времен пандемийного 2020-го, следует из материалов ЦБ. Среднегодовой разрыв между негативными и позитивными оценками спроса почти удвоился — с 3,9 до ",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "企业面临自疫情以来的最疲软需求"
-    },
-    {
-      "title": "Восемь популярных пищевых красителей связали с повышенным риском гипертонии",
-      "link": "https://lenta.ru/news/2026/12/22/vosem-populyarnyh-pischevyh-krasiteley-svyazali-s-povyshennym-riskom-gipertonii/",
-      "source": "Lenta",
-      "pubDate": "Tue, 22 Dec 2026 00:31:06 +0300",
+      "pubDate": "Tue, 22 Dec 2026 13:04:48 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "八种常见的食用色素与高血压风险增加有关"
+      "titleZh": "企业面临大流行以来最疲软的需求"
     },
     {
-      "title": "Популярная телезвезда показала фигуру в микрошортах после похудения на 19 килограммов",
-      "link": "https://lenta.ru/news/2026/12/21/populyarnaya-telezvezda-pokazala-figuru-v-mikroshortah-posle-pohudeniya-na-19-kilogrammov/",
+      "title": "В России сформировался катастрофический дефицит одного вида машин",
+      "link": "https://lenta.ru/news/2026/12/22/v-rossii-sformirovalsya-katastroficheskiy-defitsit-odnogo-vida-mashin/",
       "source": "Lenta",
-      "pubDate": "Mon, 21 Dec 2026 21:48:00 +0300",
+      "pubDate": "Tue, 22 Dec 2026 13:04:00 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "知名电视明星在减掉19公斤体重后，身穿超短裤展示身材。"
+      "titleZh": "俄罗斯一种汽车出现灾难性短缺"
     },
     {
-      "title": "Мужчина лишился части кишечника после употребления популярного сезонного фрукта",
-      "link": "https://lenta.ru/news/2026/12/21/muzhchina-lishilsya-chasti-kishechnika-posle-upotrebleniya-populyarnogo-sezonnogo-frukta/",
+      "title": "Песков назвал пустыми обвинения в причастности России к взрыву в Сербии",
+      "link": "https://iz.ru/2223753/peskov-nazval-pustymi-obvineniia-v-prichastnosti-rossii-k-vzryvu-v-serbii-izi",
+      "source": "Izvestia",
+      "pubDate": "Tue, 22 Dec 2026 12:25:56 +0300",
+      "summary": "<p>Обвинения в причастности России к взрыву на заводе в Сербии не обоснованны. Об этом 22 декабря заявил официальный представитель Кремля Дмитрий Песков.</p> <p>«Это всё абсолютно пустые обвинения, которые не имеют никак",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "佩斯科夫称对俄罗斯参与塞尔维亚爆炸的指控是空洞的"
+    },
+    {
+      "title": "В работе аптек «Озерки» и «Доктор Столетов» произошел технический сбой",
+      "link": "https://iz.ru/2223747/2026-12-22/v-rabote-aptek-ozerki-i-doktor-stoletov-proizoshel-tekhnicheskii-sboi",
+      "source": "Izvestia",
+      "pubDate": "Tue, 22 Dec 2026 12:23:34 +0300",
+      "summary": "<p>Аптечные сети «Озерки» и «Доктор Столетов» 22 декабря сообщили о технических неполадках на сайтах, из-за которых временно прекратили обслуживание онлайн-покупателей. Об этом говорится в уведомлениях на сайтах аптек, у",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "Ozerki 和 Doctor Stoletov 药房的工作出现技术故障"
+    },
+    {
+      "title": "В России обрушились продажи одной отечественной машины",
+      "link": "https://lenta.ru/news/2026/12/22/v-rossii-obrushilis-prodazhi-odnoy-otechestvennoy-mashiny/",
       "source": "Lenta",
-      "pubDate": "Mon, 21 Dec 2026 20:29:00 +0300",
+      "pubDate": "Tue, 22 Dec 2026 11:54:18 +0300",
       "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "男子食用一种热门时令水果后肠道部分坏死"
+      "titleZh": "俄罗斯一款国产汽车销量暴跌"
+    },
+    {
+      "title": "Politico: разведка Европы не нашла признаков диверсии на заводе в Сербии",
+      "link": "https://www.vedomosti.ru/politics/news/2026/12/22/1422834-zavode-v-serbii",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 22 Dec 2026 11:50:10 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "Politico：欧洲情报机构未发现塞尔维亚一家工厂遭到破坏的迹象"
+    },
+    {
+      "title": "Стало известно о предложении Порошенко Залужному",
+      "link": "https://lenta.ru/news/2026/12/22/stalo-izvestno-o-predlozhenii-poroshenko-zaluzhnomu/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 11:35:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "波罗申科向扎卢日内的提议为人所知"
+    },
+    {
+      "title": "«Ламбумиз» по предварительным итогам нарастил продажи на 43% в IV квартале",
+      "link": "https://www.vedomosti.ru/investments/news/2026/12/22/1422831-lambumiz-narastil-prodazhi",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 22 Dec 2026 11:32:33 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "Lambumiz初步业绩显示，第四季度销售额增长43%"
+    },
+    {
+      "title": "Россиянам подсказали способы сэкономить на закупках к Новому году",
+      "link": "https://lenta.ru/news/2026/12/22/zakup/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 11:01:00 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯人获悉如何节省新年购物费用"
+    },
+    {
+      "title": "Популярный овощ оказался помощником в борьбе с лишним весом",
+      "link": "https://lenta.ru/news/2026/12/22/populyarnyy-ovosch-okazalsya-pomoschnikom-v-borbe-s-lishnim-vesom/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 10:49:43 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "事实证明，一种受欢迎的蔬菜有助于对抗体重过重。"
+    },
+    {
+      "title": "Anthropic отложила выпуск Claude Opus 5.6 из-за риска создания биооружия",
+      "link": "https://www.vedomosti.ru/technology/news/2026/12/22/1422797-anthropic-otlozhila",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 22 Dec 2026 09:45:31 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "由于生物武器风险，Claude Opus 5.6 人为延迟发布"
+    },
+    {
+      "title": "«Известия»: бизнес столкнулся с самым слабым спросом со времен пандемии",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/22/1422795-izvestiya-biznes",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 22 Dec 2026 09:28:48 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "《消息报》：企业面临疫情以来最疲软的需求"
+    },
+    {
+      "title": "Мерц связал взрыв на заводе в Сербии с конфликтом на Украине",
+      "link": "https://lenta.ru/news/2026/12/22/merts-svyazal-vzryv-na-zavode-v-serbii-s-konfliktom-na-ukraine/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 09:26:07 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "梅尔茨将塞尔维亚一家工厂爆炸与乌克兰冲突联系起来"
+    },
+    {
+      "title": "Популярная блогерша устроила похороны груди и взорвала соцсети",
+      "link": "https://lenta.ru/news/2026/12/22/populyarnaya-blogersha-ustroila-pohorony-grudi-i-vzorvala-sotsseti/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 09:04:24 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "某人气博主举办胸葬，引爆社交网络"
+    },
+    {
+      "title": "Популярные в России праздничные блюда описали фразой «итальянцы и пробовать не станут»",
+      "link": "https://lenta.ru/news/2026/12/22/populyarnye-v-rossii-prazdnichnye-blyuda-opisali-frazoy-italyantsy-i-probovat-ne-stanut/",
+      "source": "Lenta",
+      "pubDate": "Tue, 22 Dec 2026 09:00:13 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "俄罗斯流行的节日菜肴被描述为“意大利人根本不会尝试”"
+    },
+    {
+      "title": "Внедрение ИИ может привести к дефициту бюджета в Великобритании",
+      "link": "https://www.vedomosti.ru/technology/news/2026/12/22/1422788-vnedrenie-ii-mozhet",
+      "source": "Vedomosti",
+      "pubDate": "Tue, 22 Dec 2026 08:47:50 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "人工智能的引入可能导致英国出现预算赤字"
     },
     {
       "title": "Путин: товарооборот России со странами СНГ превысит $120 млрд",
@@ -250,29 +282,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "普京：俄罗斯与独联体国家的贸易额将超过1200亿美元"
-    },
-    {
-      "title": "Назван самый популярный в Google запрос о моде",
-      "link": "https://lenta.ru/news/2026/12/21/nazvan-samyy-populyarnyy-v-google-zapros-o-mode/",
-      "source": "Lenta",
-      "pubDate": "Mon, 21 Dec 2026 19:45:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "谷歌上最热门的时尚搜索词揭晓"
-    },
-    {
-      "title": "Странные девчонки стали популярными в сети",
-      "link": "https://lenta.ru/news/2026/12/21/strannye-devchonki-stali-populyarnymi-v-seti/",
-      "source": "Lenta",
-      "pubDate": "Mon, 21 Dec 2026 19:13:00 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "“怪女孩”在网上走红"
+      "titleZh": "普京：俄罗斯与独联体国家贸易额将突破1200亿美元"
     },
     {
       "title": "Профсоюз допустил забастовки на заводах Volkswagen с января",
@@ -283,7 +293,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "工会自1月起允许大众汽车工厂举行罢工"
+      "titleZh": "自一月份以来，工会允许大众汽车工厂举行罢工"
     },
     {
       "title": "LG зарегистрировала новые товарные знаки в России",
@@ -294,7 +304,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "LG在俄罗斯注册了新商标"
+      "titleZh": "LG在俄罗斯注册新商标"
     },
     {
       "title": "Новак: потребление газа в России вырастет на 20 млрд кубометров по итогам года",
@@ -305,18 +315,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "诺瓦克：俄罗斯的天然气消费量到年底将增加200亿立方米"
-    },
-    {
-      "title": "В России вырос спрос на изъятое у ипотечных должников имущество",
-      "link": "https://lenta.ru/news/2026/12/21/v-rossii-vyros-spros-na-iz-yatoe-u-ipotechnyh-dolzhnikov-imuschestvo/",
-      "source": "Lenta",
-      "pubDate": "Mon, 21 Dec 2026 17:22:22 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "在俄罗斯，对从抵押贷款借款人处收回的房产的需求有所增加。"
+      "titleZh": "诺瓦克：年底俄罗斯天然气消费量将增加200亿立方米"
     },
     {
       "title": "Решетников: Россия нарастила экспорт удобрений в Сербию на 22%",
@@ -327,7 +326,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "列谢特尼科夫：俄罗斯对塞尔维亚的化肥出口量增加了22%"
+      "titleZh": "列舍特尼科夫：俄罗斯对塞尔维亚化肥出口增加22%"
     },
     {
       "title": "В Сербии опровергли сообщения о причастности России к взрыву на заводе",
@@ -338,7 +337,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "塞尔维亚否认俄罗斯与工厂爆炸事件有关的报道"
+      "titleZh": "塞尔维亚否认俄罗斯参与核电站爆炸的报道"
     },
     {
       "title": "Песков: Россия не получала предложений Зеленского продлить перемирие",
@@ -349,7 +348,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "佩斯科夫：俄罗斯未收到泽连斯基关于延长停火的提议"
+      "titleZh": "佩斯科夫：俄罗斯尚未收到泽连斯基任何延长停战的建议"
     },
     {
       "title": "Россия и Иран обсуждают с Азербайджаном поставки газа через республику",
@@ -360,7 +359,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯和伊朗正在与阿塞拜疆讨论经该国供应天然气事宜"
+      "titleZh": "俄罗斯和伊朗正在与阿塞拜疆讨论通过该共和国供应天然气的问题"
     },
     {
       "title": "Товарооборот России и Ирана вырос на 10%",
@@ -371,7 +370,7 @@
       "tags": [
         "需求↑"
       ],
-      "titleZh": "俄罗斯与伊朗的贸易额增长了10%"
+      "titleZh": "俄罗斯与伊朗贸易额增长10%"
     },
     {
       "title": "Поставки легковых машин из Китая выросли почти в два раза",
@@ -382,7 +381,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "来自中国的乘用车供应量几乎翻了一番"
+      "titleZh": "来自中国的乘用车供应量几乎翻倍"
     },
     {
       "title": "Доля США и Западной Европы в мировом экспорте оружия достигла 74%",
@@ -393,7 +392,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "美国和西欧在全球武器出口中的占比达到74%"
+      "titleZh": "美国和西欧占全球武器出口份额达74%"
     },
     {
       "title": "Нефть Brent снизилась в цене",
@@ -404,7 +403,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "布伦特原油价格下跌"
+      "titleZh": "布伦特油价下跌"
     },
     {
       "title": "Индекс деловой активности RSBI снизился с 53,4 до 48,9 пункта",
@@ -415,18 +414,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "RSBI 商业活动指数从 53.4 点降至 48.9 点"
-    },
-    {
-      "title": "Delfi: отказ Латвии от завода Rheinmetall приведет к срыву поставок оружия ВСУ",
-      "link": "https://www.vedomosti.ru/politics/news/2026/12/20/1422324-delfi-otkaz-latvii",
-      "source": "Vedomosti",
-      "pubDate": "Sun, 20 Dec 2026 08:03:06 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "Delfi：拉脱维亚拒绝莱茵金属公司建厂将导致对乌克兰武装部队的武器供应中断"
+      "titleZh": "RSBI PMI从53.4点下降至48.9点"
     }
   ]
 }
