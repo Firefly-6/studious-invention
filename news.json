@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-25T00:47:22.354Z",
-  "count": 30,
+  "updated": "2026-12-25T07:05:25.284Z",
+  "count": 39,
   "items": [
+    {
+      "title": "Россиянам назвали стоимость аренды жилья на праздники в популярных малых городах",
+      "link": "https://lenta.ru/news/2026/12/25/rossiyanam-nazvali-stoimost-arendy-zhilya-na-prazdniki-v-populyarnyh-malyh-gorodah/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 09:32:51 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑",
+        "价格"
+      ],
+      "titleZh": "俄罗斯人获悉了在热门小城镇租赁节日住房的费用。"
+    },
+    {
+      "title": "Названы зарплаты водителей-экспедиторов в России",
+      "link": "https://iz.ru/2225333/2026-12-25/nazvany-zarplaty-voditelei-ekspeditorov-v-rossii",
+      "source": "Izvestia",
+      "pubDate": "Fri, 25 Dec 2026 08:00:00 +0300",
+      "summary": "<p>В ноябре и первую неделю декабря 2026 года число откликов на предложения о подработке в сфере доставки, грузоперевозок и логистики в России выросло на 21% по сравнению с сентябрем-октябрем этого же года. В среднем исп",
+      "tags": [
+        "供给↓",
+        "物流"
+      ],
+      "titleZh": "俄罗斯货运司机薪资公布"
+    },
     {
       "title": "В России подорожало популярное мясо",
       "link": "https://lenta.ru/news/2026/12/25/v-rossii-podorozhalo-populyarnoe-myaso/",
@@ -12,31 +36,7 @@
         "需求↑",
         "价格"
       ],
-      "titleZh": "俄罗斯热门肉类价格上涨"
-    },
-    {
-      "title": "Видимо Nvidia: скандал с Хуангом спровоцировал новую торговую войну США и КНР",
-      "link": "https://iz.ru/2225027/dmitrii-migunov/vidimo-nvidia-skandal-s-khuangom-sprovotciroval-novuiu-torgovuiu-voinu-ssha-i-knr",
-      "source": "Izvestia",
-      "pubDate": "Fri, 25 Dec 2026 00:02:00 +0300",
-      "summary": "Китайцы могут запретить поставки редкоземов в Соединенные Штаты",
-      "tags": [
-        "供给↓",
-        "中俄贸易"
-      ],
-      "titleZh": "显然是英伟达：黄仁勋的丑闻引发了美国和中国之间的新一轮贸易战。"
-    },
-    {
-      "title": "Банк России снизил курс доллара",
-      "link": "https://lenta.ru/news/2026/12/24/bank-rossii-snizil-kurs-dollara/",
-      "source": "Lenta",
-      "pubDate": "Thu, 24 Dec 2026 17:50:42 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓",
-        "汇率"
-      ],
-      "titleZh": "俄罗斯央行下调美元汇率"
+      "titleZh": "俄罗斯的热门肉类价格上涨"
     },
     {
       "title": "Хуснуллин: власти наметили план по снижению себестоимости строительства жилья",
@@ -51,48 +51,235 @@
       "titleZh": "胡斯努林：政府已制定降低住房建设成本的计划"
     },
     {
-      "title": "Трамп сообщил, что подписал документы о пошлине на импорт антрацита",
-      "link": "https://ria.ru/20261225/tramp-2141155721.html",
-      "source": "RIA",
-      "pubDate": "Fri, 25 Dec 2026 03:23:29 +0300",
+      "title": "Спецпредставитель Путина сделал Трампу неожиданное предложение",
+      "link": "https://lenta.ru/news/2026/12/25/spetspredstavitel-putina-sdelal-trampu-neozhidannoe-predlozhenie/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 09:55:00 +0300",
       "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "特朗普表示，他已签署关于对进口无烟煤征收关税的文件。"
+      "titleZh": "普京的特别代表向特朗普提出了一个意想不到的提议"
     },
     {
-      "title": "Общественный совет при ФСБ предложил регулировать распространение видеоигр в РФ",
-      "link": "https://iz.ru/2225688/2026-12-25/obshchestvennyi-sovet-pri-fsb-predlozhil-regulirovat-rasprostranenie-videoigr-v-rf",
-      "source": "Izvestia",
-      "pubDate": "Fri, 25 Dec 2026 02:51:12 +0300",
-      "summary": "<p>Креативная индустрия превратилась в фактор, влияющий на национальную безопасность России, поэтому деятельность по разработке и распространению видеоигр необходимо регулировать на государственном уровне. Такое мнение в",
+      "title": "Мечты россиян о сокращении рабочих дней развеяли",
+      "link": "https://lenta.ru/news/2026/12/25/mechty-rossiyan-o-sokraschenii-rabochih-dney-razveyali/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 09:51:24 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯人缩短工作日的梦想破灭了"
+    },
+    {
+      "title": "Работницы белорусского завода преобразились и покорили зрителей",
+      "link": "https://lenta.ru/news/2026/12/25/rabotnitsy-zavoda-preobrazilis-i-pokorili-zriteley/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 09:47:49 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "白俄罗斯工厂的女工们焕然一新，征服了观众。"
+    },
+    {
+      "title": "В БКС опровергли информацию о продаже компании",
+      "link": "https://ria.ru/20261225/bks-2141186793.html",
+      "source": "RIA",
+      "pubDate": "Fri, 25 Dec 2026 09:38:57 +0300",
+      "summary": "",
       "tags": [
         "需求↑"
       ],
-      "titleZh": "联邦安全局公共委员会提议对俄罗斯联邦境内的电子游戏传播进行监管。"
+      "titleZh": "BKS否认了有关出售该公司的消息。"
     },
     {
-      "title": "В посольстве РФ предупредили о новом витке цен на газ в Европе",
-      "link": "https://iz.ru/2225676/2026-12-25/v-posolstve-rf-predupredili-o-novom-vitke-tcen-na-gaz-v-evrope",
+      "title": "СК возбудил уголовное дело после взрыва газового баллона в сыроварне в Адыгее",
+      "link": "https://iz.ru/2225748/2026-12-25/sk-vozbudil-ugolovnoe-delo-posle-vzryva-gazovogo-ballona-v-syrovarne-v-adygee",
       "source": "Izvestia",
-      "pubDate": "Fri, 25 Dec 2026 01:00:00 +0300",
-      "summary": "<p>Полный запрет на импорт российского сжиженного природного газа в Евросоюз с 1 января 2027 года сократит предложение на рынке и вызовет новый скачок цен. Об этом «Известиям» сообщили в посольстве России в ФРГ.</p>",
+      "pubDate": "Fri, 25 Dec 2026 09:24:59 +0300",
+      "summary": "<p>В Адыгее возбуждено уголовное дело после взрыва газового баллона в цехе по производству сыра в станице Дондуковской, в результате которого несколько работников получили множественные термические ожоги. Об этом 25 дека",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯大使馆警告称，欧洲天然气价格将迎来新一轮上涨。"
+      "titleZh": "在阿迪格共和国奶酪厂发生煤气罐爆炸事件后，俄罗斯联邦调查委员会（СК）立案侦查。"
     },
     {
-      "title": "В Минпромторге сообщили о росте экспорта лекарств в Африку в десятки раз",
-      "link": "https://iz.ru/2225667/2026-12-25/v-minpromtorge-soobshchili-o-roste-eksporta-lekarstv-v-afriku-v-desiatki-raz",
+      "title": "Врач назвала нежелательное сочетание напитков и продуктов на новогоднем столе",
+      "link": "https://iz.ru/2225741/2026-12-25/vrach-nazvala-nezhelatelnoe-sochetanie-napitkov-i-produktov-na-novogodnem-stole",
       "source": "Izvestia",
-      "pubDate": "Fri, 25 Dec 2026 00:30:00 +0300",
-      "summary": "<p>Экспорт российской фармацевтической продукции и медицинских изделий за первые 10 месяцев 2026 года увеличился на 7,1% по сравнению с аналогичным периодом прошлого года, при этом главным драйвером взрывного роста стали",
+      "pubDate": "Fri, 25 Dec 2026 09:09:20 +0300",
+      "summary": "<p>Совместное употребление шампанского и мандаринов может усилить раздражение слизистой желудка и спровоцировать изжогу. Об этом 25 декабря сообщила гастроэнтеролог Первой городской клинической больницы им. Е.Е. Волосеви",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "医生列举了新年餐桌上不宜搭配的饮品和食物"
+    },
+    {
+      "title": "Трамп пообещал передать Украине ракеты для Patriot. Кто оплатит поставку?",
+      "link": "https://lenta.ru/news/2026/12/25/long-tramp-poobeschal-peredat-ukraine-rakety-dlya-patriot-kto-oplatit-postavku/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 09:04:00 +0300",
+      "summary": "",
       "tags": [
         "供给↓"
       ],
-      "titleZh": "俄罗斯工贸部表示，对非洲的药品出口增长了数十倍。"
+      "titleZh": "特朗普承诺向乌克兰提供“爱国者”导弹。谁来支付这笔费用？"
+    },
+    {
+      "title": "Хакеры похитили данные карт более 32 тыс. покупателей в Австралии",
+      "link": "https://iz.ru/2225734/khakery-pokhitili-dannye-kart-bolee-32-tys-pokupatelei-v-avstralii-izi",
+      "source": "Izvestia",
+      "pubDate": "Fri, 25 Dec 2026 08:45:39 +0300",
+      "summary": "<p>Более 32 тыс. покупателей австралийского бренда одежды Supré могли лишиться данных банковских карт из-за кибератаки, продолжавшейся более шести недель. Об этом 24 декабря сообщил телеканал <a href=\"https://7news.com.a",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "黑客窃取了3.2万多名澳大利亚顾客的银行卡数据"
+    },
+    {
+      "title": "Участник популярного шоу поверг продюсеров в шок поцелуем с несовершеннолетней",
+      "link": "https://lenta.ru/news/2026/12/25/shock/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 08:33:22 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "热门节目的参赛者因与未成年人接吻而令制作人震惊。"
+    },
+    {
+      "title": "Россия направила предложение по безвизу заокеанской стране",
+      "link": "https://lenta.ru/news/2026/12/25/rossiya-napravila-predlozhenie-po-bezvizu-zaokeanskoy-strane/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 07:57:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯向一个海外国家提出了免签建议"
+    },
+    {
+      "title": "В России развернут производство «Воинов»",
+      "link": "https://lenta.ru/news/2026/12/25/v-rossii-razvernut-proizvodstvo-voinov/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 07:47:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "俄罗斯将部署“勇士”的生产"
+    },
+    {
+      "title": "Москвичи отправили 6 тыс. зоотоваров в приюты для животных Белгородской области",
+      "link": "https://iz.ru/2225745/2026-12-25/moskvichi-otpravili-6-tys-zootovarov-v-priiuty-dlia-zhivotnykh-belgorodskoi-oblasti",
+      "source": "Izvestia",
+      "pubDate": "Fri, 25 Dec 2026 07:40:41 +0300",
+      "summary": "<p>Волонтеры <a href=\"https://iz.ru/tag/moskva\" target=\"_blank\">Москвы</a> собрали и отправили в приюты для животных Белгородской области свыше 6 тыс. единиц товаров в рамках акции «Накорми друга». Об этом 25 декабря соо",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "莫斯科人向别尔哥罗德州的动物收容所捐赠了6000件宠物用品。"
+    },
+    {
+      "title": "Дмитриев призвал США к сотрудничеству с Россией в Арктике",
+      "link": "https://iz.ru/2225743/dmitriev-prizval-ssha-k-sotrudnichestvu-s-rossiei-v-arktike-izi",
+      "source": "Izvestia",
+      "pubDate": "Fri, 25 Dec 2026 07:26:25 +0300",
+      "summary": "<p>Россия и <a href=\"https://iz.ru/tag/ssha\" target=\"_blank\">США</a> могли бы наладить сотрудничество в Арктике и улучшить двусторонние отношения. С таким предложением выступил 25 декабря спецпредставитель президента РФ ",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "德米特里耶夫呼吁美国在北极地区与俄罗斯合作"
+    },
+    {
+      "title": "«Коммерсантъ»: покупателем БКС может стать ВТБ",
+      "link": "https://www.vedomosti.ru/business/news/2026/12/25/1423860-bks-stat-vtb",
+      "source": "Vedomosti",
+      "pubDate": "Fri, 25 Dec 2026 07:13:50 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "《生意人报》：VTB银行可能成为BCS的买家"
+    },
+    {
+      "title": "Шорты Skims с вырезом на промежности озадачили покупателей",
+      "link": "https://lenta.ru/news/2026/12/25/shorty-skims-s-vyrezom-na-promezhnosti-ozadachili-pokupateley/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 07:03:41 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "Skims的开裆短裤让顾客感到困惑"
+    },
+    {
+      "title": "«Узнаем в ближайшие 24 часа». Трамп прокомментировал слухи о причастности России к взрывам на оборонном заводе в Сербии",
+      "link": "https://lenta.ru/news/2026/12/25/long-uznaem-v-blizhayshie-24-chasa-tramp-prokommentiroval-sluhi-o-prichastnosti-rossii-k-vzryvam-na-oboronnom-zavode-v-serbii/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 07:03:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "“我们将在接下来的24小时内知道。” 特朗普就有关俄罗斯卷入塞尔维亚国防工厂爆炸事件的传言发表评论"
+    },
+    {
+      "title": "Как Восточная Европа изменила формат поддержки Украины. Разбор",
+      "link": "https://iz.ru/2225293/2026-12-25/kak-vostochnaia-evropa-izmenila-format-podderzhki-ukrainy-razbor",
+      "source": "Izvestia",
+      "pubDate": "Fri, 25 Dec 2026 07:00:02 +0300",
+      "summary": "<p>В течение 2026 года восточноевропейские страны заметно изменили свое отношение к украинскому конфликту. Практически везде подход к Украине стал более прагматичным, но если в одних государствах это означает сокращение ",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "东欧如何改变对乌克兰的支持方式。分析"
+    },
+    {
+      "title": "Сжечь бумажку и съесть виноград: какие новогодние ритуалы привлекают любовь и удачу",
+      "link": "https://iz.ru/2223790/2026-12-25/szhech-bumazhku-i-sest-vinograd-kakie-novogodnie-ritualy-privlekaiut-liubov-i-udachu",
+      "source": "Izvestia",
+      "pubDate": "Fri, 25 Dec 2026 07:00:00 +0300",
+      "summary": "<p>Сжечь записку с желанием и выпить пепел с шампанским, съесть 12 виноградин под бой курантов или надеть красное белье в надежде встретить любовь — новогодние ритуалы остаются популярным способом привлечь удачу и измени",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "烧纸条和吃葡萄：哪些新年仪式能吸引爱情和好运？"
+    },
+    {
+      "title": "Трамп анонсировал скорое появление у США новых истребителей F-47 и ледокола",
+      "link": "https://iz.ru/2225725/2026-12-25/tramp-anonsiroval-skoroe-poiavlenie-u-ssha-novykh-istrebitelei-f-47-i-ledokola",
+      "source": "Izvestia",
+      "pubDate": "Fri, 25 Dec 2026 06:37:58 +0300",
+      "summary": "<p>Американские военные в ближайшее время получат новые истребители F-47 и новый ледокол, который станет первым из 14 заказанных судов такого типа. Об этом 24 декабря заявил президент <a href=\"https://iz.ru/tag/ssha\" tar",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "特朗普宣布美国即将拥有新型F-47战斗机和破冰船"
+    },
+    {
+      "title": "Стоматолог рассказала о распространенной ошибке россиян перед новогодним застольем",
+      "link": "https://lenta.ru/news/2026/12/25/stomatolog-rasskazala-o-rasprostranennoy-oshibke-rossiyan-pered-novogodnim-zastoliem/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 05:01:15 +0300",
+      "summary": "",
+      "tags": [
+        "需求↑"
+      ],
+      "titleZh": "牙医谈到俄罗斯人在新年聚餐前常犯的一个错误"
+    },
+    {
+      "title": "Трамп ответил на вопрос о причастности России к взрывам на оборонном заводе в Сербии",
+      "link": "https://lenta.ru/news/2026/12/25/tramp-otvetil-na-vopros-o-prichastnosti-rossii-k-vzryvam-na-oboronnom-zavode-v-serbii/",
+      "source": "Lenta",
+      "pubDate": "Fri, 25 Dec 2026 04:59:00 +0300",
+      "summary": "",
+      "tags": [
+        "供给↓"
+      ],
+      "titleZh": "特朗普回应了有关俄罗斯参与塞尔维亚国防工厂爆炸事件的问题。"
     },
     {
       "title": "В России пресекли более 134 млн попыток продажи обуви с нарушениями",
@@ -114,7 +301,7 @@
       "tags": [
         "供给↓"
       ],
-      "titleZh": "中国的一项决定对乌克兰的无人机生产造成了打击"
+      "titleZh": "中国的一项决定对乌克兰的无人机生产造成了打击。"
     },
     {
       "title": "Популярный бразильский город планирует ввести туристический налог",
@@ -150,50 +337,6 @@
       "titleZh": "文化部长表示导演短缺"
     },
     {
-      "title": "Мировой автогигант зафиксировал обвал продаж",
-      "link": "https://lenta.ru/news/2026/12/24/mirovoy-avtogigant-zafiksiroval-obval-prodazh/",
-      "source": "Lenta",
-      "pubDate": "Thu, 24 Dec 2026 18:32:15 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "全球汽车巨头遭遇销量暴跌"
-    },
-    {
-      "title": "Покупательница осталась с обнаженной грудью в драке у магазина Victoria's Secret",
-      "link": "https://lenta.ru/news/2026/12/24/pokupatelnitsa-ostalas-s-obnazhennoy-grudyu-v-drake-u-magazina-victoria-s-secret/",
-      "source": "Lenta",
-      "pubDate": "Thu, 24 Dec 2026 17:17:07 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "在维多利亚的秘密商店发生的争吵中，一名女顾客的胸部被扯露。"
-    },
-    {
-      "title": "Популярная российская блогерша в слезах рассказала о разводе",
-      "link": "https://lenta.ru/news/2026/12/24/populyarnaya-rossiyskaya-blogersha-v-slezah-rasskazala-o-razvode/",
-      "source": "Lenta",
-      "pubDate": "Thu, 24 Dec 2026 17:09:12 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯知名博主泪洒直播间，讲述离婚经历"
-    },
-    {
-      "title": "В российском городе выставили на продажу лоурайдер на базе советской машины",
-      "link": "https://lenta.ru/news/2026/12/24/v-rossiyskom-gorode-vystavili-na-prodazhu-lourayder-na-baze-sovetskoy-mashiny/",
-      "source": "Lenta",
-      "pubDate": "Thu, 24 Dec 2026 17:09:09 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "一辆基于苏联汽车的低趴车在俄罗斯的一个城市被挂牌出售。"
-    },
-    {
       "title": "Миллер: поставки газа на внутренний рынок превысят 390 млрд куб. м",
       "link": "https://www.vedomosti.ru/business/news/2026/12/24/1423714-miller-postavki-gaza",
       "source": "Vedomosti",
@@ -203,17 +346,6 @@
         "供给↓"
       ],
       "titleZh": "米勒：对国内市场的天然气供应量将超过3900亿立方米"
-    },
-    {
-      "title": "Названы пять главных стран — покупателей российской мороженой рыбы",
-      "link": "https://lenta.ru/news/2026/12/24/nazvany-pyat-glavnyh-stran-pokupateley-rossiyskoy-morozhenoy-ryby/",
-      "source": "Lenta",
-      "pubDate": "Thu, 24 Dec 2026 16:55:29 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯冷冻鱼的五大主要购买国已公布"
     },
     {
       "title": "Суд в Нидерландах запретил продажу умных очков от Meta",
@@ -247,17 +379,6 @@
         "需求↑"
       ],
       "titleZh": "“Sber”将为所有顾客开放终端上的生物识别支付功能。"
-    },
-    {
-      "title": "Перед коммунальной катастрофой в Дудинке расходы на ремонт сетей сократили в 11 раз",
-      "link": "https://lenta.ru/news/2026/12/24/pered-kommunalnoy-katastrofoy-v-dudinke-sokratili-rashody-na-remont-setey-v-11-raz/",
-      "source": "Lenta",
-      "pubDate": "Thu, 24 Dec 2026 16:06:50 +0300",
-      "summary": "",
-      "tags": [
-        "供给↓"
-      ],
-      "titleZh": "在杜丁卡发生市政灾难之前，管网维修费用被削减了11倍。"
     },
     {
       "title": "Спрос на ипотеку и кредиты наличными вырос почти вдвое",
@@ -313,28 +434,6 @@
         "需求↑"
       ],
       "titleZh": "二手房市场11个月的销售额已超过2025年的总额。"
-    },
-    {
-      "title": "ЦБ: спрос на наличные в октябре – ноябре стабилизировался",
-      "link": "https://www.vedomosti.ru/finance/news/2026/12/23/1423321-spros-na-nalichnie",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 23 Dec 2026 15:22:36 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "俄罗斯中央银行：10月至11月期间对现金的需求趋于稳定"
-    },
-    {
-      "title": "Песков отказался обсуждать продажу активов Райффайзенбанка",
-      "link": "https://www.vedomosti.ru/business/news/2026/12/23/1423302-peskov-otkazalsya",
-      "source": "Vedomosti",
-      "pubDate": "Wed, 23 Dec 2026 14:30:59 +0300",
-      "summary": "",
-      "tags": [
-        "需求↑"
-      ],
-      "titleZh": "佩斯科夫拒绝讨论出售莱夫艾森银行资产一事"
     }
   ]
 }
